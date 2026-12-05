@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "BBCA.JK",
-      "weight": 0.2087727
+      "weight": 0.21775669
     },
     {
       "symbol": "BBRI.JK",
-      "weight": 0.1390773
+      "weight": 0.1281724
     },
     {
       "symbol": "BMRI.JK",
-      "weight": 0.1115537
-    },
-    {
-      "symbol": "ASII.JK",
-      "weight": 0.0493731
+      "weight": 0.100071296
     },
     {
       "symbol": "BBNI.JK",
-      "weight": 0.042533897
+      "weight": 0.0444449
     },
     {
       "symbol": "TLKM.JK",
-      "weight": 0.0387896
+      "weight": 0.0418264
+    },
+    {
+      "symbol": "ASII.JK",
+      "weight": 0.0417165
     },
     {
       "symbol": "INDF.JK",
-      "weight": 0.0261429
+      "weight": 0.0300688
+    },
+    {
+      "symbol": "BUMI.JK",
+      "weight": 0.0214005
     },
     {
       "symbol": "ADRO.JK",
-      "weight": 0.0207381
+      "weight": 0.021036798
     },
     {
-      "symbol": "BRPT.JK",
-      "weight": 0.0207135
-    },
-    {
-      "symbol": "AADI.JK",
-      "weight": 0.019872399
+      "symbol": "BRMS.JK",
+      "weight": 0.021033
     }
   ]
 }

@@ -2,44 +2,44 @@
   "symbol": "EWS",
   "holdings": [
     {
-      "symbol": "D05.SI",
-      "weight": 0.2383262
-    },
-    {
       "symbol": "O39.SI",
-      "weight": 0.2344761
+      "weight": 0.2394841
     },
     {
-      "symbol": "U11.SI",
-      "weight": 0.0505263
+      "symbol": "D05.SI",
+      "weight": 0.23740919
     },
     {
-      "symbol": "C6L.SI",
-      "weight": 0.0475251
+      "symbol": "SE",
+      "weight": 0.050722197
     },
     {
-      "symbol": "BS6.SI",
-      "weight": 0.047368396
+      "symbol": "S68.SI",
+      "weight": 0.050296303
     },
     {
       "symbol": "Z74.SI",
-      "weight": 0.0461583
+      "weight": 0.048506998
+    },
+    {
+      "symbol": "U11.SI",
+      "weight": 0.048232198
     },
     {
       "symbol": "S63.SI",
-      "weight": 0.0459871
+      "weight": 0.048092097
     },
     {
-      "symbol": "A17U.SI",
-      "weight": 0.045211002
+      "symbol": "GRAB",
+      "weight": 0.047548298
     },
     {
-      "symbol": "BN4.SI",
-      "weight": 0.044493098
+      "symbol": "BS6.SI",
+      "weight": 0.0462001
     },
     {
-      "symbol": "F34.SI",
-      "weight": 0.0400771
+      "symbol": "C6L.SI",
+      "weight": 0.0460714
     }
   ]
 }

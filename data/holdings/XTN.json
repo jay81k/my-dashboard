@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "RXO",
-      "weight": 0.0395598
-    },
-    {
-      "symbol": "R",
-      "weight": 0.0332486
-    },
-    {
-      "symbol": "LUV",
-      "weight": 0.031631
-    },
-    {
-      "symbol": "UPS",
-      "weight": 0.031447202
+      "weight": 0.0409002
     },
     {
       "symbol": "GXO",
-      "weight": 0.031382598
+      "weight": 0.034795597
+    },
+    {
+      "symbol": "LUV",
+      "weight": 0.0338098
+    },
+    {
+      "symbol": "R",
+      "weight": 0.0329655
     },
     {
       "symbol": "LYFT",
-      "weight": 0.0312789
+      "weight": 0.0328736
+    },
+    {
+      "symbol": "UPS",
+      "weight": 0.0321847
+    },
+    {
+      "symbol": "CAR",
+      "weight": 0.0299997
+    },
+    {
+      "symbol": "DAL",
+      "weight": 0.0299315
     },
     {
       "symbol": "CSX",
-      "weight": 0.030996598
-    },
-    {
-      "symbol": "UNP",
-      "weight": 0.030815301
-    },
-    {
-      "symbol": "NSC",
-      "weight": 0.0305983
+      "weight": 0.0297977
     },
     {
       "symbol": "EXPD",
-      "weight": 0.0304186
+      "weight": 0.029735798
     }
   ]
 }

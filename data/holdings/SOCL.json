@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "META",
-      "weight": 0.1111255
-    },
-    {
-      "symbol": "035420.KS",
-      "weight": 0.0953053
+      "weight": 0.098984204
     },
     {
       "symbol": "0700.HK",
-      "weight": 0.0907762
+      "weight": 0.09552941
     },
     {
-      "symbol": "SPOT",
-      "weight": 0.0647928
+      "symbol": "035420.KS",
+      "weight": 0.0794134
     },
     {
       "symbol": "RDDT",
-      "weight": 0.0638144
+      "weight": 0.0625497
     },
     {
-      "symbol": "NTES",
-      "weight": 0.055744
+      "symbol": "SPOT",
+      "weight": 0.0617872
     },
     {
-      "symbol": "PINS",
-      "weight": 0.0552915
-    },
-    {
-      "symbol": "1024.HK",
-      "weight": 0.0495292
-    },
-    {
-      "symbol": "MTCH",
-      "weight": 0.049292497
+      "symbol": "TME",
+      "weight": 0.060404703
     },
     {
       "symbol": "GOOGL",
-      "weight": 0.0483806
+      "weight": 0.0456251
+    },
+    {
+      "symbol": "PINS",
+      "weight": 0.044896796
+    },
+    {
+      "symbol": "MTCH",
+      "weight": 0.0444191
+    },
+    {
+      "symbol": "NTES",
+      "weight": 0.0441057
     }
   ]
 }

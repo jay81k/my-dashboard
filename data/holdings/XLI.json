@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "GE",
-      "weight": 0.058828402
-    },
-    {
-      "symbol": "CAT",
-      "weight": 0.053779997
+      "weight": 0.0649043
     },
     {
       "symbol": "RTX",
-      "weight": 0.0505899
+      "weight": 0.0505854
+    },
+    {
+      "symbol": "CAT",
+      "weight": 0.0496113
     },
     {
       "symbol": "GEV",
-      "weight": 0.0429242
+      "weight": 0.038991302
     },
     {
       "symbol": "UNP",
-      "weight": 0.033930197
+      "weight": 0.0335065
     },
     {
       "symbol": "DE",
-      "weight": 0.0318591
-    },
-    {
-      "symbol": "ETN",
-      "weight": 0.026996901
+      "weight": 0.0311992
     },
     {
       "symbol": "BA",
-      "weight": 0.025474
+      "weight": 0.0254845
     },
     {
       "symbol": "UBER",
-      "weight": 0.025039999
+      "weight": 0.0253548
     },
     {
-      "symbol": "LMT",
-      "weight": 0.024306
+      "symbol": "ETN",
+      "weight": 0.024207002
+    },
+    {
+      "symbol": "ADP",
+      "weight": 0.0236131
     }
   ]
 }

@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "AAPL",
-      "weight": 0.0770069
+      "weight": 0.0815136
     },
     {
       "symbol": "NVDA",
-      "weight": 0.0758232
+      "weight": 0.0582469
     },
     {
       "symbol": "MSFT",
-      "weight": 0.0593322
+      "weight": 0.0570794
     },
     {
       "symbol": "AMZN",
-      "weight": 0.0361188
+      "weight": 0.040069498
     },
     {
       "symbol": "GOOGL",
-      "weight": 0.0251408
+      "weight": 0.0273293
     },
     {
       "symbol": "AVGO",
-      "weight": 0.0237518
+      "weight": 0.0243452
     },
     {
       "symbol": "META",
-      "weight": 0.020762898
+      "weight": 0.0220411
     },
     {
       "symbol": "GOOG",
-      "weight": 0.020247199
-    },
-    {
-      "symbol": "LLY",
-      "weight": 0.0173671
+      "weight": 0.0218834
     },
     {
       "symbol": "TSLA",
-      "weight": 0.017252099
+      "weight": 0.0183976
+    },
+    {
+      "symbol": "LLY",
+      "weight": 0.0176034
     }
   ]
 }

@@ -3,19 +3,15 @@
   "holdings": [
     {
       "symbol": "AGPXX",
-      "weight": 0.41786468
-    },
-    {
-      "symbol": "BRNH27",
-      "weight": 0.1100292
+      "weight": 0.3794751
     },
     {
       "symbol": "TBLL",
-      "weight": 0.057764802
+      "weight": 0.0648068
     },
     {
-      "symbol": "WINZ26",
-      "weight": 0.0206866
+      "symbol": "BRNJ27",
+      "weight": 0.0637202
     }
   ]
 }

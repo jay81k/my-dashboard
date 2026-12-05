@@ -2,44 +2,44 @@
   "symbol": "RSPC",
   "holdings": [
     {
+      "symbol": "APP",
+      "weight": 0.066504
+    },
+    {
       "symbol": "DIS",
-      "weight": 0.0544889
-    },
-    {
-      "symbol": "ECHO",
-      "weight": 0.0543184
-    },
-    {
-      "symbol": "NYT",
-      "weight": 0.0539131
-    },
-    {
-      "symbol": "SKYD",
-      "weight": 0.053899396
-    },
-    {
-      "symbol": "LYV",
-      "weight": 0.053547602
+      "weight": 0.061250903
     },
     {
       "symbol": "OMC",
-      "weight": 0.0531043
+      "weight": 0.0573578
     },
     {
-      "symbol": "ROKU",
-      "weight": 0.0519135
+      "symbol": "TTWO",
+      "weight": 0.0558558
     },
     {
-      "symbol": "TKO",
-      "weight": 0.0483846
+      "symbol": "CHTR",
+      "weight": 0.055691
+    },
+    {
+      "symbol": "LYV",
+      "weight": 0.053653598
+    },
+    {
+      "symbol": "NYT",
+      "weight": 0.053407203
     },
     {
       "symbol": "CMCSA",
-      "weight": 0.0483189
+      "weight": 0.0516636
     },
     {
-      "symbol": "META",
-      "weight": 0.0481497
+      "symbol": "TKO",
+      "weight": 0.0513312
+    },
+    {
+      "symbol": "ECHO",
+      "weight": 0.049942
     }
   ]
 }

@@ -2,44 +2,44 @@
   "symbol": "REMX",
   "holdings": [
     {
-      "symbol": "SQM",
-      "weight": 0.0868694
-    },
-    {
       "symbol": "ALB",
-      "weight": 0.0866914
+      "weight": 0.0864639
     },
     {
-      "symbol": "600111.SS",
-      "weight": 0.0724353
-    },
-    {
-      "symbol": "MP",
-      "weight": 0.0710208
+      "symbol": "SQM",
+      "weight": 0.084722206
     },
     {
       "symbol": "LYC.AX",
-      "weight": 0.0680483
+      "weight": 0.0808459
+    },
+    {
+      "symbol": "600111.SS",
+      "weight": 0.0757374
+    },
+    {
+      "symbol": "MP",
+      "weight": 0.0703416
     },
     {
       "symbol": "PLS.AX",
-      "weight": 0.053694703
+      "weight": 0.055858497
     },
     {
       "symbol": "601958.SS",
-      "weight": 0.0495019
-    },
-    {
-      "symbol": "ILU.AX",
-      "weight": 0.0447024
+      "weight": 0.054274604
     },
     {
       "symbol": "600549.SS",
-      "weight": 0.043979503
+      "weight": 0.0487933
     },
     {
-      "symbol": "7610.TW",
-      "weight": 0.0387182
+      "symbol": "ILU.AX",
+      "weight": 0.046005502
+    },
+    {
+      "symbol": "600392.SS",
+      "weight": 0.0349131
     }
   ]
 }

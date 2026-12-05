@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "HDFCBANK.NS",
-      "weight": 0.0628267
+      "weight": 0.0698
     },
     {
       "symbol": "ICICIBANK.NS",
-      "weight": 0.0590728
+      "weight": 0.0625384
     },
     {
       "symbol": "RELIANCE.NS",
-      "weight": 0.053164903
+      "weight": 0.055671703
     },
     {
       "symbol": "BHARTIARTL.NS",
-      "weight": 0.043979503
+      "weight": 0.0421736
     },
     {
       "symbol": "INFY.NS",
-      "weight": 0.0286164
+      "weight": 0.0252243
     },
     {
-      "symbol": "AXISBANK.BO",
-      "weight": 0.02238
-    },
-    {
-      "symbol": "LT.NS",
-      "weight": 0.020711
-    },
-    {
-      "symbol": "KOTAKBANK.NS",
-      "weight": 0.0200404
+      "symbol": "XTSLA",
+      "weight": 0.024607899
     },
     {
       "symbol": "M&M.NS",
-      "weight": 0.0196195
+      "weight": 0.021317698
     },
     {
-      "symbol": "BAJFINANCE.BO",
-      "weight": 0.0185587
+      "symbol": "AXISBANK.BO",
+      "weight": 0.0204982
+    },
+    {
+      "symbol": "LT.NS",
+      "weight": 0.0198129
+    },
+    {
+      "symbol": "KOTAKBANK.NS",
+      "weight": 0.0195839
     }
   ]
 }

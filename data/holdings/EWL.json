@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "ROP.SW",
-      "weight": 0.14960161
+      "weight": 0.1492966
     },
     {
       "symbol": "NOVN.SW",
-      "weight": 0.1286401
+      "weight": 0.120645
     },
     {
       "symbol": "NESN.SW",
-      "weight": 0.114071704
+      "weight": 0.1164691
     },
     {
       "symbol": "UBSG.SW",
-      "weight": 0.0581672
+      "weight": 0.0547112
     },
     {
       "symbol": "ZURN.SW",
-      "weight": 0.0458609
+      "weight": 0.0454778
     },
     {
       "symbol": "CFR.SW",
-      "weight": 0.038543
+      "weight": 0.0447689
     },
     {
       "symbol": "ABBN.SW",
-      "weight": 0.037832603
+      "weight": 0.044544
     },
     {
       "symbol": "LONN.SW",
-      "weight": 0.0294336
+      "weight": 0.030432401
     },
     {
       "symbol": "SREN.SW",
-      "weight": 0.0281923
+      "weight": 0.027342899
     },
     {
-      "symbol": "GIVN.SW",
-      "weight": 0.024878198
+      "symbol": "HOLN.SW",
+      "weight": 0.0251352
     }
   ]
 }

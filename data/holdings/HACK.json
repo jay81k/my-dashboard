@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "AVGO",
-      "weight": 0.059924897
-    },
-    {
-      "symbol": "CRWD",
-      "weight": 0.057519797
-    },
-    {
-      "symbol": "CSCO",
-      "weight": 0.0541343
-    },
-    {
-      "symbol": "PANW",
-      "weight": 0.052562
-    },
-    {
-      "symbol": "RBRK",
-      "weight": 0.0510074
-    },
-    {
-      "symbol": "ZS",
-      "weight": 0.050275102
+      "weight": 0.0579264
     },
     {
       "symbol": "NTSK",
-      "weight": 0.0499187
+      "weight": 0.0571847
+    },
+    {
+      "symbol": "PANW",
+      "weight": 0.056406397
+    },
+    {
+      "symbol": "ZS",
+      "weight": 0.0535147
+    },
+    {
+      "symbol": "CRWD",
+      "weight": 0.052515604
+    },
+    {
+      "symbol": "NET",
+      "weight": 0.0502223
+    },
+    {
+      "symbol": "CSCO",
+      "weight": 0.049404502
     },
     {
       "symbol": "OKTA",
-      "weight": 0.0483153
+      "weight": 0.048754703
+    },
+    {
+      "symbol": "RBRK",
+      "weight": 0.046614
     },
     {
       "symbol": "NOC",
-      "weight": 0.0476612
-    },
-    {
-      "symbol": "GD",
-      "weight": 0.047236398
+      "weight": 0.046409898
     }
   ]
 }

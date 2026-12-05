@@ -2,44 +2,44 @@
   "symbol": "PAVE",
   "holdings": [
     {
-      "symbol": "EMR",
-      "weight": 0.0370018
-    },
-    {
-      "symbol": "NUE",
-      "weight": 0.0369166
-    },
-    {
       "symbol": "FAST",
-      "weight": 0.0365633
+      "weight": 0.037968
+    },
+    {
+      "symbol": "EMR",
+      "weight": 0.037225798
     },
     {
       "symbol": "DE",
-      "weight": 0.035994798
+      "weight": 0.0357869
     },
     {
-      "symbol": "URI",
-      "weight": 0.033371
+      "symbol": "NUE",
+      "weight": 0.0355867
+    },
+    {
+      "symbol": "CRH",
+      "weight": 0.0326244
     },
     {
       "symbol": "UNP",
-      "weight": 0.0324708
+      "weight": 0.0325777
     },
     {
       "symbol": "CSX",
-      "weight": 0.0320015
+      "weight": 0.0321736
+    },
+    {
+      "symbol": "URI",
+      "weight": 0.0314237
+    },
+    {
+      "symbol": "PH",
+      "weight": 0.031290602
     },
     {
       "symbol": "NSC",
-      "weight": 0.031955
-    },
-    {
-      "symbol": "PWR",
-      "weight": 0.0308623
-    },
-    {
-      "symbol": "ROK",
-      "weight": 0.030780999
+      "weight": 0.0310895
     }
   ]
 }

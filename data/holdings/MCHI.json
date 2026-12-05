@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "0700.HK",
-      "weight": 0.1321038
+      "weight": 0.1268916
     },
     {
       "symbol": "9988.HK",
-      "weight": 0.0914321
+      "weight": 0.0891933
     },
     {
       "symbol": "00939",
-      "weight": 0.0484372
+      "weight": 0.0492437
     },
     {
       "symbol": "01398",
-      "weight": 0.0288183
+      "weight": 0.0288039
     },
     {
       "symbol": "1810.HK",
-      "weight": 0.0253564
+      "weight": 0.0262866
     },
     {
       "symbol": "03988",
-      "weight": 0.023043102
+      "weight": 0.0234698
     },
     {
       "symbol": "3690.HK",
-      "weight": 0.020184701
-    },
-    {
-      "symbol": "PDD",
-      "weight": 0.0178047
-    },
-    {
-      "symbol": "9999.HK",
-      "weight": 0.017478699
+      "weight": 0.0200138
     },
     {
       "symbol": "02318",
-      "weight": 0.0172417
+      "weight": 0.0190817
+    },
+    {
+      "symbol": "PDD",
+      "weight": 0.018399201
+    },
+    {
+      "symbol": "9999.HK",
+      "weight": 0.016896501
     }
   ]
 }

@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "ASML.AS",
-      "weight": 0.028552799
+      "weight": 0.025077902
     },
     {
       "symbol": "ROP.SW",
-      "weight": 0.016038
-    },
-    {
-      "symbol": "SHEL.L",
-      "weight": 0.0146059
-    },
-    {
-      "symbol": "NOVN.SW",
-      "weight": 0.0138843
+      "weight": 0.0163615
     },
     {
       "symbol": "HSBA.L",
-      "weight": 0.0137115
+      "weight": 0.013667299
+    },
+    {
+      "symbol": "SHEL.L",
+      "weight": 0.0133504
+    },
+    {
+      "symbol": "NOVN.SW",
+      "weight": 0.0132837
     },
     {
       "symbol": "AZN.L",
-      "weight": 0.013191399
+      "weight": 0.0132691
     },
     {
       "symbol": "NESN.SW",
-      "weight": 0.0123675
-    },
-    {
-      "symbol": "SAP.DE",
-      "weight": 0.011148
+      "weight": 0.012904201
     },
     {
       "symbol": "8306.T",
-      "weight": 0.010904401
+      "weight": 0.010550801
     },
     {
-      "symbol": "SIE.DE",
-      "weight": 0.0099903
+      "symbol": "7203.T",
+      "weight": 0.0098387
+    },
+    {
+      "symbol": "SAP.DE",
+      "weight": 0.0096831
     }
   ]
 }

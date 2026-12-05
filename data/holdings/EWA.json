@@ -2,44 +2,44 @@
   "symbol": "EWA",
   "holdings": [
     {
-      "symbol": "BHP.AX",
-      "weight": 0.1432844
-    },
-    {
       "symbol": "CBA.AX",
-      "weight": 0.1366779
+      "weight": 0.1399728
     },
     {
-      "symbol": "NAB.AX",
-      "weight": 0.0633924
+      "symbol": "BHP.AX",
+      "weight": 0.1391197
     },
     {
       "symbol": "WBC.AX",
-      "weight": 0.0616941
+      "weight": 0.060696002
     },
     {
       "symbol": "ANZ.AX",
-      "weight": 0.060295
+      "weight": 0.0583961
+    },
+    {
+      "symbol": "NAB.AX",
+      "weight": 0.056578398
     },
     {
       "symbol": "CSL.AX",
-      "weight": 0.0470938
-    },
-    {
-      "symbol": "MQG.AX",
-      "weight": 0.0450703
+      "weight": 0.0481602
     },
     {
       "symbol": "WES.AX",
-      "weight": 0.042651802
+      "weight": 0.0438805
+    },
+    {
+      "symbol": "MQG.AX",
+      "weight": 0.0427665
     },
     {
       "symbol": "WDS.AX",
-      "weight": 0.031041902
+      "weight": 0.0294576
     },
     {
-      "symbol": "RIO.AX",
-      "weight": 0.026833799
+      "symbol": "GMG.AX",
+      "weight": 0.0275769
     }
   ]
 }

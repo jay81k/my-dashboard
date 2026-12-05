@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "ISRG",
-      "weight": 0.0219763
+      "weight": 0.0237916
     },
     {
       "symbol": "PTC",
-      "weight": 0.018494
-    },
-    {
-      "symbol": "ROK",
-      "weight": 0.0179127
+      "weight": 0.020271398
     },
     {
       "symbol": "6954.T",
-      "weight": 0.017785799
-    },
-    {
-      "symbol": "NOVT",
-      "weight": 0.017594
+      "weight": 0.0183724
     },
     {
       "symbol": "EMR",
-      "weight": 0.0167107
+      "weight": 0.01798
     },
     {
-      "symbol": "2317.TW",
-      "weight": 0.0160635
+      "symbol": "ROK",
+      "weight": 0.0177215
     },
     {
-      "symbol": "ILMN",
-      "weight": 0.0160375
+      "symbol": "JBTM",
+      "weight": 0.0170485
+    },
+    {
+      "symbol": "G1A.DE",
+      "weight": 0.0168553
+    },
+    {
+      "symbol": "NDSN",
+      "weight": 0.0167181
     },
     {
       "symbol": "HEXA-B.ST",
-      "weight": 0.0159261
+      "weight": 0.0164063
     },
     {
-      "symbol": "IPGP",
-      "weight": 0.015797699
+      "symbol": "2317.TW",
+      "weight": 0.0160587
     }
   ]
 }

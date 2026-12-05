@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "APA",
-      "weight": 0.051819302
-    },
-    {
-      "symbol": "XOM",
-      "weight": 0.050157297
-    },
-    {
-      "symbol": "COP",
-      "weight": 0.0496272
+      "weight": 0.0517341
     },
     {
       "symbol": "EOG",
-      "weight": 0.049536098
-    },
-    {
-      "symbol": "MPC",
-      "weight": 0.0489769
-    },
-    {
-      "symbol": "CVX",
-      "weight": 0.0484585
-    },
-    {
-      "symbol": "PSX",
-      "weight": 0.0477106
-    },
-    {
-      "symbol": "TRGP",
-      "weight": 0.047551297
+      "weight": 0.051119998
     },
     {
       "symbol": "KMI",
-      "weight": 0.047435697
+      "weight": 0.050499
     },
     {
-      "symbol": "DVN",
-      "weight": 0.046837803
+      "symbol": "COP",
+      "weight": 0.050124798
+    },
+    {
+      "symbol": "TRGP",
+      "weight": 0.049335197
+    },
+    {
+      "symbol": "CVX",
+      "weight": 0.0491781
+    },
+    {
+      "symbol": "XOM",
+      "weight": 0.048773598
+    },
+    {
+      "symbol": "EQT",
+      "weight": 0.0472022
+    },
+    {
+      "symbol": "PSX",
+      "weight": 0.046771597
+    },
+    {
+      "symbol": "MPC",
+      "weight": 0.046144098
     }
   ]
 }

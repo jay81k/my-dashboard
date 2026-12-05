@@ -2,40 +2,40 @@
   "symbol": "EWZ",
   "holdings": [
     {
-      "symbol": "VALE3.SA",
-      "weight": 0.0865114
-    },
-    {
-      "symbol": "PETR3.SA",
-      "weight": 0.0847445
-    },
-    {
       "symbol": "NU",
-      "weight": 0.0847409
+      "weight": 0.097040504
     },
     {
       "symbol": "ITUB4",
-      "weight": 0.0803667
+      "weight": 0.087264
     },
     {
-      "symbol": "WEGE3.SA",
-      "weight": 0.0341812
+      "symbol": "VALE3.SA",
+      "weight": 0.0776577
     },
     {
-      "symbol": "BBDC4",
-      "weight": 0.0311785
-    },
-    {
-      "symbol": "AXIA3.SA",
-      "weight": 0.0299381
-    },
-    {
-      "symbol": "EMBJ3.SA",
-      "weight": 0.0299232
+      "symbol": "PETR3.SA",
+      "weight": 0.0633977
     },
     {
       "symbol": "B3SA3.SA",
-      "weight": 0.0297562
+      "weight": 0.0364494
+    },
+    {
+      "symbol": "BBDC4",
+      "weight": 0.0349525
+    },
+    {
+      "symbol": "WEGE3.SA",
+      "weight": 0.0339946
+    },
+    {
+      "symbol": "AXIA3.SA",
+      "weight": 0.031571902
+    },
+    {
+      "symbol": "EMBJ3.SA",
+      "weight": 0.0306686
     }
   ]
 }

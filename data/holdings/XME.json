@@ -2,44 +2,44 @@
   "symbol": "XME",
   "holdings": [
     {
-      "symbol": "CLF",
-      "weight": 0.0679817
-    },
-    {
       "symbol": "RS",
-      "weight": 0.0637973
+      "weight": 0.0677865
     },
     {
       "symbol": "NUE",
-      "weight": 0.061245397
+      "weight": 0.063778
     },
     {
-      "symbol": "STLD",
-      "weight": 0.060099803
-    },
-    {
-      "symbol": "CMC",
-      "weight": 0.0534965
+      "symbol": "CLF",
+      "weight": 0.0630684
     },
     {
       "symbol": "RGLD",
-      "weight": 0.050257303
+      "weight": 0.0611068
+    },
+    {
+      "symbol": "STLD",
+      "weight": 0.0579371
+    },
+    {
+      "symbol": "CMC",
+      "weight": 0.054597702
     },
     {
       "symbol": "NEM",
-      "weight": 0.0477735
-    },
-    {
-      "symbol": "FCX",
-      "weight": 0.0472662
+      "weight": 0.0521138
     },
     {
       "symbol": "AA",
-      "weight": 0.0445567
+      "weight": 0.0456816
+    },
+    {
+      "symbol": "MP",
+      "weight": 0.0434624
     },
     {
       "symbol": "MTRN",
-      "weight": 0.044241298
+      "weight": 0.043354303
     }
   ]
 }

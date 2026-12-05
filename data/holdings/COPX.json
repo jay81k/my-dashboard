@@ -2,44 +2,44 @@
   "symbol": "COPX",
   "holdings": [
     {
-      "symbol": "TECK-B.TO",
-      "weight": 0.0594839
+      "symbol": "BOL.ST",
+      "weight": 0.0542466
     },
     {
       "symbol": "BHP.AX",
-      "weight": 0.0573865
+      "weight": 0.053926602
+    },
+    {
+      "symbol": "TECK-B.TO",
+      "weight": 0.0519738
+    },
+    {
+      "symbol": "AAL.L",
+      "weight": 0.0498984
     },
     {
       "symbol": "HBM.TO",
-      "weight": 0.055486
-    },
-    {
-      "symbol": "SCCO",
-      "weight": 0.054899402
-    },
-    {
-      "symbol": "GLEN.L",
-      "weight": 0.0522746
-    },
-    {
-      "symbol": "FCX",
-      "weight": 0.0521075
-    },
-    {
-      "symbol": "BOL.ST",
-      "weight": 0.0485298
+      "weight": 0.0491823
     },
     {
       "symbol": "ANTO.L",
-      "weight": 0.0467849
+      "weight": 0.0489246
+    },
+    {
+      "symbol": "02899",
+      "weight": 0.0485271
+    },
+    {
+      "symbol": "GLEN.L",
+      "weight": 0.0479492
     },
     {
       "symbol": "FM.TO",
-      "weight": 0.046704
+      "weight": 0.045459
     },
     {
-      "symbol": "KGH.WA",
-      "weight": 0.0454005
+      "symbol": "5713.T",
+      "weight": 0.045078903
     }
   ]
 }

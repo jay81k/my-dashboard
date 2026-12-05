@@ -2,44 +2,44 @@
   "symbol": "UTES",
   "holdings": [
     {
-      "symbol": "CEG",
-      "weight": 0.1131176
+      "symbol": "TLN",
+      "weight": 0.1228722
     },
     {
-      "symbol": "TLN",
-      "weight": 0.1119977
+      "symbol": "CEG",
+      "weight": 0.1044603
     },
     {
       "symbol": "VST",
-      "weight": 0.0945325
+      "weight": 0.0876169
     },
     {
       "symbol": "XEL",
-      "weight": 0.0734156
+      "weight": 0.075104095
     },
     {
       "symbol": "CNP",
-      "weight": 0.0682165
+      "weight": 0.0654303
     },
     {
       "symbol": "LNT",
-      "weight": 0.0489425
-    },
-    {
-      "symbol": "ETR",
-      "weight": 0.048551604
+      "weight": 0.0501154
     },
     {
       "symbol": "NI",
-      "weight": 0.048520397
+      "weight": 0.0495417
+    },
+    {
+      "symbol": "ETR",
+      "weight": 0.0480923
     },
     {
       "symbol": "AEP",
-      "weight": 0.048443798
+      "weight": 0.0477706
     },
     {
-      "symbol": "IDA",
-      "weight": 0.0476574
+      "symbol": "WEC",
+      "weight": 0.0476474
     }
   ]
 }

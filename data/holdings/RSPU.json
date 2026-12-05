@@ -2,44 +2,44 @@
   "symbol": "RSPU",
   "holdings": [
     {
-      "symbol": "PNW",
-      "weight": 0.0345537
-    },
-    {
       "symbol": "WEC",
-      "weight": 0.034547
+      "weight": 0.0349686
     },
     {
       "symbol": "ED",
-      "weight": 0.034284502
+      "weight": 0.0348837
     },
     {
-      "symbol": "NI",
-      "weight": 0.0337941
+      "symbol": "EIX",
+      "weight": 0.034417
     },
     {
-      "symbol": "CNP",
-      "weight": 0.033716198
-    },
-    {
-      "symbol": "SO",
-      "weight": 0.033515
-    },
-    {
-      "symbol": "EVRG",
-      "weight": 0.0334282
+      "symbol": "AWK",
+      "weight": 0.0342233
     },
     {
       "symbol": "DUK",
-      "weight": 0.0334205
+      "weight": 0.0342144
     },
     {
-      "symbol": "EXC",
-      "weight": 0.0333739
+      "symbol": "NI",
+      "weight": 0.0340165
+    },
+    {
+      "symbol": "AEE",
+      "weight": 0.0337764
+    },
+    {
+      "symbol": "EVRG",
+      "weight": 0.0337337
     },
     {
       "symbol": "LNT",
-      "weight": 0.0333605
+      "weight": 0.0336752
+    },
+    {
+      "symbol": "SO",
+      "weight": 0.0336443
     }
   ]
 }

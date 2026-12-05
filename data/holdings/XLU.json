@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "NEE",
-      "weight": 0.1276792
+      "weight": 0.129944
     },
     {
       "symbol": "SO",
-      "weight": 0.0788232
+      "weight": 0.0795854
     },
     {
       "symbol": "DUK",
-      "weight": 0.0726261
+      "weight": 0.0747877
     },
     {
       "symbol": "CEG",
-      "weight": 0.063214995
+      "weight": 0.0578834
     },
     {
       "symbol": "AEP",
-      "weight": 0.051831197
+      "weight": 0.0506776
     },
     {
       "symbol": "D",
-      "weight": 0.042843297
+      "weight": 0.0439214
     },
     {
       "symbol": "SRE",
-      "weight": 0.0411479
-    },
-    {
-      "symbol": "ETR",
-      "weight": 0.037569698
+      "weight": 0.0377917
     },
     {
       "symbol": "XEL",
-      "weight": 0.036456
+      "weight": 0.0369791
+    },
+    {
+      "symbol": "ETR",
+      "weight": 0.0368997
     },
     {
       "symbol": "EXC",
-      "weight": 0.0348405
+      "weight": 0.034746397
     }
   ]
 }

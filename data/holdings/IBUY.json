@@ -2,44 +2,44 @@
   "symbol": "IBUY",
   "holdings": [
     {
-      "symbol": "W",
-      "weight": 0.040412303
-    },
-    {
       "symbol": "FIGS",
-      "weight": 0.033817798
+      "weight": 0.0296171
     },
     {
-      "symbol": "CART",
-      "weight": 0.032344602
-    },
-    {
-      "symbol": "SPOT",
-      "weight": 0.0321079
-    },
-    {
-      "symbol": "ETSY",
-      "weight": 0.0315076
-    },
-    {
-      "symbol": "PYPL",
-      "weight": 0.0283521
-    },
-    {
-      "symbol": "LQDT",
-      "weight": 0.0275857
+      "symbol": "PTON",
+      "weight": 0.0295953
     },
     {
       "symbol": "ABNB",
-      "weight": 0.0270422
+      "weight": 0.028883701
     },
     {
-      "symbol": "EXPE",
-      "weight": 0.026672298
+      "symbol": "SPOT",
+      "weight": 0.028368399
+    },
+    {
+      "symbol": "PYPL",
+      "weight": 0.028105801
+    },
+    {
+      "symbol": "CPRT",
+      "weight": 0.0280126
     },
     {
       "symbol": "MSM",
-      "weight": 0.0265182
+      "weight": 0.0278564
+    },
+    {
+      "symbol": "AMZN",
+      "weight": 0.027818501
+    },
+    {
+      "symbol": "CART",
+      "weight": 0.0275374
+    },
+    {
+      "symbol": "RVLV",
+      "weight": 0.027469398
     }
   ]
 }

@@ -2,44 +2,44 @@
   "symbol": "IJT",
   "holdings": [
     {
-      "symbol": "VSAT",
-      "weight": 0.012829601
-    },
-    {
-      "symbol": "GKOS",
-      "weight": 0.0116930995
-    },
-    {
-      "symbol": "PTGX",
-      "weight": 0.011333801
+      "symbol": "TGTX",
+      "weight": 0.0121402005
     },
     {
       "symbol": "RHP",
-      "weight": 0.0109904
+      "weight": 0.0115389
     },
     {
-      "symbol": "TGTX",
-      "weight": 0.0104937
+      "symbol": "VSAT",
+      "weight": 0.0109651005
+    },
+    {
+      "symbol": "PTGX",
+      "weight": 0.0107317995
     },
     {
       "symbol": "ALKS",
-      "weight": 0.0091976
-    },
-    {
-      "symbol": "ETSY",
-      "weight": 0.0091819
+      "weight": 0.0105402
     },
     {
       "symbol": "AWI",
-      "weight": 0.0085007
+      "weight": 0.0096693
     },
     {
       "symbol": "FSS",
-      "weight": 0.0083164
+      "weight": 0.0088609
     },
     {
       "symbol": "ZWS",
-      "weight": 0.0079968
+      "weight": 0.0083761
+    },
+    {
+      "symbol": "ETSY",
+      "weight": 0.0083603
+    },
+    {
+      "symbol": "LYFT",
+      "weight": 0.0083257
     }
   ]
 }

@@ -2,44 +2,44 @@
   "symbol": "ARKG",
   "holdings": [
     {
-      "symbol": "TEM",
-      "weight": 0.085036606
+      "symbol": "TWST",
+      "weight": 0.0846501
     },
     {
-      "symbol": "TWST",
-      "weight": 0.0824551
+      "symbol": "TEM",
+      "weight": 0.083276704
     },
     {
       "symbol": "TXG",
-      "weight": 0.080287196
-    },
-    {
-      "symbol": "ABSI",
-      "weight": 0.0547055
+      "weight": 0.073789805
     },
     {
       "symbol": "CRSP",
-      "weight": 0.052926403
+      "weight": 0.054790802
+    },
+    {
+      "symbol": "ABSI",
+      "weight": 0.0515305
     },
     {
       "symbol": "GH",
-      "weight": 0.050415803
+      "weight": 0.0511945
     },
     {
       "symbol": "NTRA",
-      "weight": 0.047886502
-    },
-    {
-      "symbol": "CDNA",
-      "weight": 0.043819297
-    },
-    {
-      "symbol": "LLY",
-      "weight": 0.0433076
+      "weight": 0.0463572
     },
     {
       "symbol": "ILMN",
-      "weight": 0.0408678
+      "weight": 0.045653902
+    },
+    {
+      "symbol": "LLY",
+      "weight": 0.0445996
+    },
+    {
+      "symbol": "BEAM",
+      "weight": 0.0391864
     }
   ]
 }

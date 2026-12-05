@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "GKOS",
-      "weight": 0.0046017
-    },
-    {
-      "symbol": "BTSG",
-      "weight": 0.0037843
+      "weight": 0.0052128
     },
     {
       "symbol": "FROG",
-      "weight": 0.0034616
+      "weight": 0.0044012
     },
     {
-      "symbol": "TWST",
-      "weight": 0.0033997
+      "symbol": "BTSG",
+      "weight": 0.0038420002
+    },
+    {
+      "symbol": "HZN",
+      "weight": 0.0038393
+    },
+    {
+      "symbol": "KYMR",
+      "weight": 0.0037342
+    },
+    {
+      "symbol": "TGTX",
+      "weight": 0.0034531
     },
     {
       "symbol": "MOG-A",
-      "weight": 0.003375
-    },
-    {
-      "symbol": "UMBF",
-      "weight": 0.0033387
+      "weight": 0.0033691002
     },
     {
       "symbol": "VSAT",
-      "weight": 0.0033331001
+      "weight": 0.0032783
     },
     {
-      "symbol": "SM",
-      "weight": 0.0033111
+      "symbol": "UMBF",
+      "weight": 0.0032735
     },
     {
-      "symbol": "EAT",
-      "weight": 0.0030979
-    },
-    {
-      "symbol": "RHP",
-      "weight": 0.0030308
+      "symbol": "PRAX",
+      "weight": 0.0031988001
     }
   ]
 }

@@ -2,44 +2,44 @@
   "symbol": "ICLN",
   "holdings": [
     {
-      "symbol": "FSLR",
-      "weight": 0.086014
+      "symbol": "NXT",
+      "weight": 0.0762305
     },
     {
-      "symbol": "NXT",
-      "weight": 0.0803567
+      "symbol": "FSLR",
+      "weight": 0.0749873
     },
     {
       "symbol": "IBE.MC",
-      "weight": 0.0704029
-    },
-    {
-      "symbol": "BE",
-      "weight": 0.0619547
+      "weight": 0.0747113
     },
     {
       "symbol": "600900.SS",
-      "weight": 0.0584271
+      "weight": 0.0626131
+    },
+    {
+      "symbol": "BE",
+      "weight": 0.060324103
     },
     {
       "symbol": "AXIA3.SA",
-      "weight": 0.0416538
-    },
-    {
-      "symbol": "VWS.CO",
-      "weight": 0.0332249
+      "weight": 0.045002
     },
     {
       "symbol": "ORA",
-      "weight": 0.0306968
+      "weight": 0.0300959
     },
     {
       "symbol": "9502.T",
-      "weight": 0.0286397
+      "weight": 0.0287484
     },
     {
-      "symbol": "ENPH",
-      "weight": 0.025200501
+      "symbol": "VWS.CO",
+      "weight": 0.0287045
+    },
+    {
+      "symbol": "EQTL3.SA",
+      "weight": 0.024820002
     }
   ]
 }

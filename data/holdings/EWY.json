@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "000660.KQ",
-      "weight": 0.23764469
+      "weight": 0.2280997
     },
     {
       "symbol": "005930.KQ",
-      "weight": 0.23025551
+      "weight": 0.21084249
     },
     {
       "symbol": "402340.KQ",
-      "weight": 0.0295992
-    },
-    {
-      "symbol": "009150.KQ",
-      "weight": 0.026055
+      "weight": 0.0277013
     },
     {
       "symbol": "105560.KQ",
-      "weight": 0.021283701
+      "weight": 0.0217959
     },
     {
-      "symbol": "055550.KQ",
-      "weight": 0.0156935
-    },
-    {
-      "symbol": "006400.KQ",
-      "weight": 0.0145251
-    },
-    {
-      "symbol": "086790.KQ",
-      "weight": 0.014473701
-    },
-    {
-      "symbol": "005380.KQ",
-      "weight": 0.0144243
+      "symbol": "009150.KQ",
+      "weight": 0.0217477
     },
     {
       "symbol": "068270.KS",
-      "weight": 0.0135097
+      "weight": 0.0170001
+    },
+    {
+      "symbol": "055550.KQ",
+      "weight": 0.0165348
+    },
+    {
+      "symbol": "005380.KQ",
+      "weight": 0.0156682
+    },
+    {
+      "symbol": "086790.KQ",
+      "weight": 0.0155309
+    },
+    {
+      "symbol": "006400.KQ",
+      "weight": 0.0137079
     }
   ]
 }

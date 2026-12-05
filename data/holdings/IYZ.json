@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "CSCO",
-      "weight": 0.23698379
+      "weight": 0.22752051
     },
     {
       "symbol": "VZ",
-      "weight": 0.1132676
+      "weight": 0.122338496
     },
     {
       "symbol": "ANET",
-      "weight": 0.1069423
+      "weight": 0.1179379
     },
     {
       "symbol": "T",
-      "weight": 0.0422481
+      "weight": 0.0466079
     },
     {
       "symbol": "MSI",
-      "weight": 0.0407638
+      "weight": 0.0463545
     },
     {
       "symbol": "CMCSA",
-      "weight": 0.037301198
-    },
-    {
-      "symbol": "SPCX",
-      "weight": 0.0364348
+      "weight": 0.042048704
     },
     {
       "symbol": "TMUS",
-      "weight": 0.0347634
+      "weight": 0.0384213
     },
     {
-      "symbol": "CIEN",
-      "weight": 0.0327757
+      "symbol": "UI",
+      "weight": 0.038141698
     },
     {
-      "symbol": "LITE",
-      "weight": 0.032449998
+      "symbol": "SPCX",
+      "weight": 0.0381373
+    },
+    {
+      "symbol": "CHTR",
+      "weight": 0.034855798
     }
   ]
 }

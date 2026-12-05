@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "GS",
-      "weight": 0.1026266
+      "weight": 0.09702191
     },
     {
       "symbol": "CAT",
-      "weight": 0.071444504
+      "weight": 0.0668533
     },
     {
       "symbol": "MSFT",
-      "weight": 0.059875697
+      "weight": 0.0569144
     },
     {
       "symbol": "AMGN",
-      "weight": 0.053462602
+      "weight": 0.0544985
     },
     {
       "symbol": "V",
-      "weight": 0.047448803
-    },
-    {
-      "symbol": "UNH",
-      "weight": 0.0466893
+      "weight": 0.050086297
     },
     {
       "symbol": "TRV",
-      "weight": 0.045456
-    },
-    {
-      "symbol": "AAPL",
-      "weight": 0.0395374
-    },
-    {
-      "symbol": "JPM",
-      "weight": 0.0386667
+      "weight": 0.0471529
     },
     {
       "symbol": "SHW",
-      "weight": 0.0381584
+      "weight": 0.042003497
+    },
+    {
+      "symbol": "HD",
+      "weight": 0.041504696
+    },
+    {
+      "symbol": "UNH",
+      "weight": 0.041486003
+    },
+    {
+      "symbol": "AAPL",
+      "weight": 0.041353997
     }
   ]
 }

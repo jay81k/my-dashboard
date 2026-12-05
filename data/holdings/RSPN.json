@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "ALLE",
-      "weight": 0.0145562
-    },
-    {
-      "symbol": "LMT",
-      "weight": 0.0144506
+      "weight": 0.014767501
     },
     {
       "symbol": "VLTO",
-      "weight": 0.0139142005
-    },
-    {
-      "symbol": "FTV",
-      "weight": 0.0138651
-    },
-    {
-      "symbol": "MAS",
-      "weight": 0.013773
+      "weight": 0.0147542
     },
     {
       "symbol": "PNR",
-      "weight": 0.0136627
+      "weight": 0.0146097
     },
     {
-      "symbol": "URI",
-      "weight": 0.0134931
+      "symbol": "MAS",
+      "weight": 0.014599101
     },
     {
-      "symbol": "HII",
-      "weight": 0.0134129
+      "symbol": "DD",
+      "weight": 0.0141733
+    },
+    {
+      "symbol": "LUV",
+      "weight": 0.0141063
     },
     {
       "symbol": "SWK",
-      "weight": 0.0133712
+      "weight": 0.0140866
     },
     {
-      "symbol": "LDOS",
-      "weight": 0.0132303
+      "symbol": "FTV",
+      "weight": 0.0140122
+    },
+    {
+      "symbol": "ADP",
+      "weight": 0.0139368
+    },
+    {
+      "symbol": "GNRC",
+      "weight": 0.013833899
     }
   ]
 }

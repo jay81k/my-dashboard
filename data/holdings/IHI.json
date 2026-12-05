@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "ABT",
-      "weight": 0.179941
+      "weight": 0.1728801
     },
     {
       "symbol": "ISRG",
-      "weight": 0.1494411
+      "weight": 0.1424822
     },
     {
       "symbol": "MDT",
-      "weight": 0.115714595
-    },
-    {
-      "symbol": "BDX",
-      "weight": 0.046825398
-    },
-    {
-      "symbol": "GEHC",
-      "weight": 0.0455856
+      "weight": 0.1090706
     },
     {
       "symbol": "IDXX",
-      "weight": 0.0455237
+      "weight": 0.0562618
     },
     {
       "symbol": "EW",
-      "weight": 0.0454254
+      "weight": 0.0497622
+    },
+    {
+      "symbol": "BDX",
+      "weight": 0.0492734
     },
     {
       "symbol": "SYK",
-      "weight": 0.045092
+      "weight": 0.0485011
+    },
+    {
+      "symbol": "GEHC",
+      "weight": 0.047575597
     },
     {
       "symbol": "RMD",
-      "weight": 0.0437188
+      "weight": 0.043683
     },
     {
-      "symbol": "DXCM",
-      "weight": 0.0409296
+      "symbol": "BSX",
+      "weight": 0.0407206
     }
   ]
 }

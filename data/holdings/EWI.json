@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "UCG.MI",
-      "weight": 0.16421221
+      "weight": 0.19564791
     },
     {
       "symbol": "ISP.MI",
-      "weight": 0.1376192
+      "weight": 0.1335483
     },
     {
       "symbol": "ENEL.MI",
-      "weight": 0.1166479
-    },
-    {
-      "symbol": "ENI.MI",
-      "weight": 0.054865196
+      "weight": 0.1222499
     },
     {
       "symbol": "G.MI",
-      "weight": 0.047933403
+      "weight": 0.045483798
+    },
+    {
+      "symbol": "ENI.MI",
+      "weight": 0.0442219
     },
     {
       "symbol": "RACE.MI",
-      "weight": 0.0473972
+      "weight": 0.0441089
     },
     {
       "symbol": "PRY.MI",
-      "weight": 0.043217603
+      "weight": 0.043688003
     },
     {
       "symbol": "LDO.MI",
-      "weight": 0.0389636
+      "weight": 0.038801897
     },
     {
       "symbol": "BMPS.MI",
-      "weight": 0.0384553
+      "weight": 0.0377417
     },
     {
       "symbol": "PST.MI",
-      "weight": 0.0370682
+      "weight": 0.0372648
     }
   ]
 }

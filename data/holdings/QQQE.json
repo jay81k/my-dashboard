@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "MRNA",
-      "weight": 0.0129901
+      "weight": 0.0147033
+    },
+    {
+      "symbol": "APP",
+      "weight": 0.014028
+    },
+    {
+      "symbol": "IDXX",
+      "weight": 0.013641899
     },
     {
       "symbol": "WMT",
-      "weight": 0.0122488
+      "weight": 0.0132736005
     },
     {
       "symbol": "MAR",
-      "weight": 0.012151199
-    },
-    {
-      "symbol": "GILD",
-      "weight": 0.0121297
+      "weight": 0.0131853
     },
     {
       "symbol": "REGN",
-      "weight": 0.0120778
+      "weight": 0.012993701
+    },
+    {
+      "symbol": "GILD",
+      "weight": 0.0128076
+    },
+    {
+      "symbol": "COST",
+      "weight": 0.012584601
+    },
+    {
+      "symbol": "GEHC",
+      "weight": 0.0125049
     },
     {
       "symbol": "NXPI",
-      "weight": 0.0120188
-    },
-    {
-      "symbol": "TXN",
-      "weight": 0.0119919
-    },
-    {
-      "symbol": "ADI",
-      "weight": 0.0119788
-    },
-    {
-      "symbol": "ISRG",
-      "weight": 0.0119221
-    },
-    {
-      "symbol": "KDP",
-      "weight": 0.0116993
+      "weight": 0.0122816
     }
   ]
 }

@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "FRO",
-      "weight": 0.0630168
-    },
-    {
-      "symbol": "9104.T",
-      "weight": 0.0531841
-    },
-    {
-      "symbol": "1308.HK",
-      "weight": 0.0528346
+      "weight": 0.059402
     },
     {
       "symbol": "011200.KQ",
-      "weight": 0.0515895
+      "weight": 0.056202304
+    },
+    {
+      "symbol": "9104.T",
+      "weight": 0.051052097
+    },
+    {
+      "symbol": "1308.HK",
+      "weight": 0.0506947
     },
     {
       "symbol": "9107.T",
-      "weight": 0.0494448
-    },
-    {
-      "symbol": "HAFNI.OL",
-      "weight": 0.0449326
+      "weight": 0.0490101
     },
     {
       "symbol": "0316.HK",
-      "weight": 0.0445912
-    },
-    {
-      "symbol": "MAERSK-B.CO",
-      "weight": 0.0434011
+      "weight": 0.0476612
     },
     {
       "symbol": "INSW",
-      "weight": 0.043333102
+      "weight": 0.0447826
+    },
+    {
+      "symbol": "MAERSK-B.CO",
+      "weight": 0.041616403
+    },
+    {
+      "symbol": "1919.HK",
+      "weight": 0.0411323
     },
     {
       "symbol": "WAWI.OL",
-      "weight": 0.0409358
+      "weight": 0.041027397
     }
   ]
 }

@@ -2,44 +2,44 @@
   "symbol": "KIE",
   "holdings": [
     {
-      "symbol": "KMPR",
-      "weight": 0.0219865
+      "symbol": "RYAN",
+      "weight": 0.0220237
+    },
+    {
+      "symbol": "PLMR",
+      "weight": 0.0216683
     },
     {
       "symbol": "MRSH",
-      "weight": 0.020462101
+      "weight": 0.0213624
     },
     {
-      "symbol": "BWIN",
-      "weight": 0.0204002
+      "symbol": "KMPR",
+      "weight": 0.0210865
     },
     {
       "symbol": "AJG",
-      "weight": 0.0203697
+      "weight": 0.0208999
     },
     {
       "symbol": "EG",
-      "weight": 0.020153001
-    },
-    {
-      "symbol": "RYAN",
-      "weight": 0.020044401
-    },
-    {
-      "symbol": "WTM",
-      "weight": 0.0199656
-    },
-    {
-      "symbol": "ACGL",
-      "weight": 0.0199591
+      "weight": 0.0206007
     },
     {
       "symbol": "SIGI",
-      "weight": 0.0197629
+      "weight": 0.0203497
     },
     {
-      "symbol": "AFG",
-      "weight": 0.0197563
+      "symbol": "AIZ",
+      "weight": 0.020326
+    },
+    {
+      "symbol": "BRO",
+      "weight": 0.020283401
+    },
+    {
+      "symbol": "BWIN",
+      "weight": 0.0200843
     }
   ]
 }

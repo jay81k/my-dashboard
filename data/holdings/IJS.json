@@ -2,44 +2,44 @@
   "symbol": "IJS",
   "holdings": [
     {
-      "symbol": "PAYC",
-      "weight": 0.0109533
-    },
-    {
-      "symbol": "SM",
-      "weight": 0.010334999
+      "symbol": "XTSLA",
+      "weight": 0.0133378
     },
     {
       "symbol": "MTCH",
-      "weight": 0.010228699
+      "weight": 0.0106732
+    },
+    {
+      "symbol": "PAYC",
+      "weight": 0.0101852
+    },
+    {
+      "symbol": "EPAM",
+      "weight": 0.0093426
     },
     {
       "symbol": "JXN",
-      "weight": 0.0090461
-    },
-    {
-      "symbol": "KMX",
-      "weight": 0.0084958
+      "weight": 0.0090768
     },
     {
       "symbol": "VSXY",
-      "weight": 0.0082629
-    },
-    {
-      "symbol": "EMN",
-      "weight": 0.0081964
+      "weight": 0.0090453
     },
     {
       "symbol": "POOL",
-      "weight": 0.0080617
+      "weight": 0.0087292995
     },
     {
-      "symbol": "LW",
-      "weight": 0.0080086
+      "symbol": "MHK",
+      "weight": 0.0083587
     },
     {
-      "symbol": "XTSLA",
-      "weight": 0.0079448
+      "symbol": "KMX",
+      "weight": 0.008039501
+    },
+    {
+      "symbol": "LNC",
+      "weight": 0.0079104
     }
   ]
 }

@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "PWR",
-      "weight": 0.0939591
+      "weight": 0.0916881
     },
     {
       "symbol": "GEV",
-      "weight": 0.08561
+      "weight": 0.0788174
     },
     {
       "symbol": "ETN",
-      "weight": 0.084565
+      "weight": 0.0769119
     },
     {
       "symbol": "VRT",
-      "weight": 0.0714625
+      "weight": 0.058544897
+    },
+    {
+      "symbol": "ANT",
+      "weight": 0.053053003
     },
     {
       "symbol": "BE",
-      "weight": 0.0455889
-    },
-    {
-      "symbol": "NVDA",
-      "weight": 0.043492198
-    },
-    {
-      "symbol": "AVGO",
-      "weight": 0.0424703
+      "weight": 0.0439082
     },
     {
       "symbol": "GOOGL",
-      "weight": 0.0402073
+      "weight": 0.043122
+    },
+    {
+      "symbol": "AVGO",
+      "weight": 0.0430085
     },
     {
       "symbol": "CEG",
-      "weight": 0.036370598
+      "weight": 0.033778902
     },
     {
-      "symbol": "CCO.TO",
-      "weight": 0.0348273
+      "symbol": "NVDA",
+      "weight": 0.0328685
     }
   ]
 }

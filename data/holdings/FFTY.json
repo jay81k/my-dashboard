@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "CDNA",
-      "weight": 0.0457496
-    },
-    {
-      "symbol": "RNG",
-      "weight": 0.0299981
-    },
-    {
-      "symbol": "MPC",
-      "weight": 0.029581001
-    },
-    {
-      "symbol": "CRWD",
-      "weight": 0.0291029
-    },
-    {
-      "symbol": "OET.OL",
-      "weight": 0.0287082
-    },
-    {
-      "symbol": "ILMN",
-      "weight": 0.0281912
-    },
-    {
-      "symbol": "VLO",
-      "weight": 0.0268358
-    },
-    {
-      "symbol": "HALO",
-      "weight": 0.025892401
-    },
-    {
-      "symbol": "OKTA",
-      "weight": 0.0254757
+      "weight": 0.045593802
     },
     {
       "symbol": "SN",
-      "weight": 0.0241392
+      "weight": 0.030228801
+    },
+    {
+      "symbol": "APPN",
+      "weight": 0.0291609
+    },
+    {
+      "symbol": "FIGS",
+      "weight": 0.0259716
+    },
+    {
+      "symbol": "TENB",
+      "weight": 0.0247644
+    },
+    {
+      "symbol": "KNSA",
+      "weight": 0.024492199
+    },
+    {
+      "symbol": "LFST",
+      "weight": 0.023078598
+    },
+    {
+      "symbol": "FROG",
+      "weight": 0.0226482
+    },
+    {
+      "symbol": "GMAB",
+      "weight": 0.0224261
+    },
+    {
+      "symbol": "HAE",
+      "weight": 0.0222821
     }
   ]
 }

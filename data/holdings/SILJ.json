@@ -2,44 +2,44 @@
   "symbol": "SILJ",
   "holdings": [
     {
+      "symbol": "CDE",
+      "weight": 0.101883
+    },
+    {
       "symbol": "HL",
-      "weight": 0.100644596
+      "weight": 0.094416305
     },
     {
       "symbol": "AG.TO",
-      "weight": 0.0996525
-    },
-    {
-      "symbol": "CDE",
-      "weight": 0.0922829
+      "weight": 0.08901379
     },
     {
       "symbol": "WPM.TO",
-      "weight": 0.060461402
-    },
-    {
-      "symbol": "BOL.ST",
-      "weight": 0.0491052
+      "weight": 0.0642393
     },
     {
       "symbol": "SSRM.TO",
-      "weight": 0.046871
+      "weight": 0.044920903
     },
     {
       "symbol": "AYA.TO",
-      "weight": 0.0419077
+      "weight": 0.044449
     },
     {
       "symbol": "EXK",
-      "weight": 0.035257
-    },
-    {
-      "symbol": "BVN",
-      "weight": 0.0328067
+      "weight": 0.0413345
     },
     {
       "symbol": "OR.TO",
-      "weight": 0.0313505
+      "weight": 0.0378652
+    },
+    {
+      "symbol": "BVN",
+      "weight": 0.030488702
+    },
+    {
+      "symbol": "TFPM.TO",
+      "weight": 0.0299095
     }
   ]
 }

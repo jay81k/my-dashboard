@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "1120.SR",
-      "weight": 0.14080161
+      "weight": 0.1480709
     },
     {
       "symbol": "2222.SR",
-      "weight": 0.12466309
+      "weight": 0.1322143
     },
     {
       "symbol": "1180.SR",
-      "weight": 0.0824543
-    },
-    {
-      "symbol": "7010.SR",
-      "weight": 0.0623846
+      "weight": 0.0896149
     },
     {
       "symbol": "1211.SR",
-      "weight": 0.0427295
+      "weight": 0.0455262
     },
     {
-      "symbol": "1010.SR",
-      "weight": 0.033539
+      "symbol": "7010.SR",
+      "weight": 0.0453158
     },
     {
       "symbol": "2010.SR",
-      "weight": 0.030899601
+      "weight": 0.035180498
+    },
+    {
+      "symbol": "1010.SR",
+      "weight": 0.0348981
     },
     {
       "symbol": "2082.SR",
-      "weight": 0.0302799
-    },
-    {
-      "symbol": "1150.SR",
-      "weight": 0.0282908
+      "weight": 0.0317159
     },
     {
       "symbol": "1060.SR",
-      "weight": 0.0282128
+      "weight": 0.0283634
+    },
+    {
+      "symbol": "1150.SR",
+      "weight": 0.027467001
     }
   ]
 }

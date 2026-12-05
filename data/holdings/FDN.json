@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "AMZN",
-      "weight": 0.100837804
+      "weight": 0.1121244
     },
     {
       "symbol": "META",
-      "weight": 0.0997402
+      "weight": 0.105994195
     },
     {
       "symbol": "CSCO",
-      "weight": 0.0901978
+      "weight": 0.085395806
     },
     {
       "symbol": "NFLX",
-      "weight": 0.0536219
+      "weight": 0.055753004
     },
     {
       "symbol": "GOOGL",
-      "weight": 0.049661897
+      "weight": 0.0541082
     },
     {
       "symbol": "ANET",
-      "weight": 0.044858597
+      "weight": 0.0464642
     },
     {
-      "symbol": "CRM",
-      "weight": 0.0444282
-    },
-    {
-      "symbol": "SNOW",
-      "weight": 0.0407622
-    },
-    {
-      "symbol": "ORCL",
-      "weight": 0.040564798
+      "symbol": "GOOG",
+      "weight": 0.0433274
     },
     {
       "symbol": "BKNG",
-      "weight": 0.0402982
+      "weight": 0.0420709
+    },
+    {
+      "symbol": "NET",
+      "weight": 0.039807
+    },
+    {
+      "symbol": "CRM",
+      "weight": 0.039019402
     }
   ]
 }

@@ -2,44 +2,44 @@
   "symbol": "IJH",
   "holdings": [
     {
-      "symbol": "OKTA",
-      "weight": 0.0100889
-    },
-    {
-      "symbol": "FTI",
-      "weight": 0.0078654
-    },
-    {
-      "symbol": "UTHR",
-      "weight": 0.0074894
-    },
-    {
-      "symbol": "ENTG",
-      "weight": 0.0068801
-    },
-    {
       "symbol": "ATI",
-      "weight": 0.0065762
+      "weight": 0.0075072004
     },
     {
       "symbol": "USFD",
-      "weight": 0.0065368996
+      "weight": 0.0071761
     },
     {
-      "symbol": "RS",
-      "weight": 0.0065057
+      "symbol": "ROIV",
+      "weight": 0.0071507003
     },
     {
-      "symbol": "XPO",
-      "weight": 0.0064733
+      "symbol": "FTI",
+      "weight": 0.0070764
+    },
+    {
+      "symbol": "UTHR",
+      "weight": 0.0070414003
     },
     {
       "symbol": "THC",
-      "weight": 0.0064167
+      "weight": 0.0067156
     },
     {
-      "symbol": "PR",
-      "weight": 0.0063559003
+      "symbol": "ENTG",
+      "weight": 0.0066217
+    },
+    {
+      "symbol": "RS",
+      "weight": 0.0063712
+    },
+    {
+      "symbol": "XPO",
+      "weight": 0.0063445
+    },
+    {
+      "symbol": "RGLD",
+      "weight": 0.0063353004
     }
   ]
 }

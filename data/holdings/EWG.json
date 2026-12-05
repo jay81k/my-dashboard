@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "SAP.DE",
-      "weight": 0.1269448
+      "weight": 0.1147016
     },
     {
       "symbol": "SIE.DE",
-      "weight": 0.1139324
+      "weight": 0.110313304
     },
     {
       "symbol": "ALV.DE",
-      "weight": 0.0989503
+      "weight": 0.1052363
     },
     {
       "symbol": "ENR.DE",
-      "weight": 0.058319803
+      "weight": 0.0557275
     },
     {
       "symbol": "DTE.DE",
-      "weight": 0.052512698
+      "weight": 0.051901
     },
     {
       "symbol": "MUV2.DE",
-      "weight": 0.0426709
+      "weight": 0.0455733
     },
     {
       "symbol": "IFX.DE",
-      "weight": 0.0391425
+      "weight": 0.0351525
     },
     {
       "symbol": "DB1.DE",
-      "weight": 0.0345008
-    },
-    {
-      "symbol": "DHL.DE",
-      "weight": 0.03199
+      "weight": 0.0350906
     },
     {
       "symbol": "DBK.DE",
-      "weight": 0.0306511
+      "weight": 0.0331049
+    },
+    {
+      "symbol": "DHL.DE",
+      "weight": 0.032491602
     }
   ]
 }

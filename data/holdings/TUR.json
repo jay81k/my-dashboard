@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "ASELS.IS",
-      "weight": 0.1328049
+      "weight": 0.13501449
     },
     {
       "symbol": "TUPRS.IS",
-      "weight": 0.1092794
+      "weight": 0.1148217
     },
     {
       "symbol": "BIMAS.IS",
-      "weight": 0.098246805
-    },
-    {
-      "symbol": "AKBNK.IS",
-      "weight": 0.0624547
-    },
-    {
-      "symbol": "THYAO.IS",
-      "weight": 0.046086702
+      "weight": 0.103932306
     },
     {
       "symbol": "KCHOL.IS",
-      "weight": 0.043147996
+      "weight": 0.048638802
     },
     {
-      "symbol": "YKBNK.IS",
-      "weight": 0.0364294
-    },
-    {
-      "symbol": "TCELL.IS",
-      "weight": 0.0342311
+      "symbol": "THYAO.IS",
+      "weight": 0.045872003
     },
     {
       "symbol": "EREGL.IS",
-      "weight": 0.0340412
+      "weight": 0.037099298
     },
     {
-      "symbol": "SAHOL.IS",
-      "weight": 0.029386
+      "symbol": "TCELL.IS",
+      "weight": 0.0364418
+    },
+    {
+      "symbol": "AKBNK.IS",
+      "weight": 0.0361728
+    },
+    {
+      "symbol": "YKBNK.IS",
+      "weight": 0.0356107
+    },
+    {
+      "symbol": "ISCTR.IS",
+      "weight": 0.027008701
     }
   ]
 }

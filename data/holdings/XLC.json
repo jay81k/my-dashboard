@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "META",
-      "weight": 0.2200402
+      "weight": 0.2050057
     },
     {
       "symbol": "GOOGL",
-      "weight": 0.1107959
+      "weight": 0.1057008
     },
     {
       "symbol": "GOOG",
-      "weight": 0.08922789
+      "weight": 0.084639795
+    },
+    {
+      "symbol": "APP",
+      "weight": 0.0632237
     },
     {
       "symbol": "DIS",
-      "weight": 0.055531904
-    },
-    {
-      "symbol": "CMCSA",
-      "weight": 0.049242903
+      "weight": 0.0582197
     },
     {
       "symbol": "TTWO",
-      "weight": 0.046968598
+      "weight": 0.053081296
     },
     {
-      "symbol": "VZ",
-      "weight": 0.0468956
+      "symbol": "CMCSA",
+      "weight": 0.0491051
     },
     {
       "symbol": "TMUS",
-      "weight": 0.046002697
+      "weight": 0.0449761
+    },
+    {
+      "symbol": "VZ",
+      "weight": 0.0448065
     },
     {
       "symbol": "T",
-      "weight": 0.0443934
-    },
-    {
-      "symbol": "NFLX",
-      "weight": 0.042579997
+      "weight": 0.043323103
     }
   ]
 }

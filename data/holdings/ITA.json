@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "GE",
-      "weight": 0.2002375
+      "weight": 0.21608129
     },
     {
       "symbol": "RTX",
-      "weight": 0.1721944
+      "weight": 0.1684075
     },
     {
       "symbol": "BA",
-      "weight": 0.068250395
+      "weight": 0.0668044
     },
     {
       "symbol": "LMT",
-      "weight": 0.0568729
+      "weight": 0.0532191
     },
     {
       "symbol": "NOC",
-      "weight": 0.050640896
-    },
-    {
-      "symbol": "GD",
-      "weight": 0.0494738
+      "weight": 0.0498176
     },
     {
       "symbol": "TDG",
-      "weight": 0.0477077
+      "weight": 0.0483885
+    },
+    {
+      "symbol": "GD",
+      "weight": 0.047335602
     },
     {
       "symbol": "HWM",
-      "weight": 0.040105
-    },
-    {
-      "symbol": "LHX",
-      "weight": 0.0396977
+      "weight": 0.043740302
     },
     {
       "symbol": "HONA",
-      "weight": 0.0375193
+      "weight": 0.039369
+    },
+    {
+      "symbol": "LHX",
+      "weight": 0.0375439
     }
   ]
 }

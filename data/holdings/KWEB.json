@@ -2,44 +2,44 @@
   "symbol": "KWEB",
   "holdings": [
     {
-      "symbol": "0700.HK",
-      "weight": 0.0991551
+      "symbol": "PDD",
+      "weight": 0.100001805
     },
     {
-      "symbol": "PDD",
-      "weight": 0.0867722
+      "symbol": "0700.HK",
+      "weight": 0.0955141
     },
     {
       "symbol": "9988.HK",
-      "weight": 0.0863403
+      "weight": 0.0812553
     },
     {
       "symbol": "3690.HK",
-      "weight": 0.075290196
+      "weight": 0.0744246
     },
     {
       "symbol": "9999.HK",
-      "weight": 0.0663507
+      "weight": 0.0640742
     },
     {
       "symbol": "2423.HK",
-      "weight": 0.0500694
+      "weight": 0.0546689
     },
     {
       "symbol": "9618.HK",
-      "weight": 0.0422097
-    },
-    {
-      "symbol": "0992.HK",
-      "weight": 0.040043402
+      "weight": 0.0457451
     },
     {
       "symbol": "9961.HK",
-      "weight": 0.0380006
+      "weight": 0.0415847
+    },
+    {
+      "symbol": "0992.HK",
+      "weight": 0.038075298
     },
     {
       "symbol": "YMM",
-      "weight": 0.0315089
+      "weight": 0.0355881
     }
   ]
 }

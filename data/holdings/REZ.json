@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "WELL",
-      "weight": 0.22883539
+      "weight": 0.2304076
     },
     {
       "symbol": "PSA",
-      "weight": 0.0857543
+      "weight": 0.084690705
     },
     {
       "symbol": "VMRK",
-      "weight": 0.0739988
+      "weight": 0.0749602
     },
     {
       "symbol": "VTR",
-      "weight": 0.068105996
+      "weight": 0.0677032
     },
     {
       "symbol": "EXR",
-      "weight": 0.0500668
+      "weight": 0.050887097
     },
     {
       "symbol": "ESS",
-      "weight": 0.042054903
+      "weight": 0.042618
     },
     {
       "symbol": "INVH",
-      "weight": 0.0391723
-    },
-    {
-      "symbol": "OHI",
-      "weight": 0.0354506
+      "weight": 0.039189998
     },
     {
       "symbol": "SUI",
-      "weight": 0.034004
+      "weight": 0.0343997
     },
     {
-      "symbol": "MAA",
-      "weight": 0.0337432
+      "symbol": "DOC",
+      "weight": 0.0341855
+    },
+    {
+      "symbol": "OHI",
+      "weight": 0.034014
     }
   ]
 }

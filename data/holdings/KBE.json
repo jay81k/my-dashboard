@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "CBC",
-      "weight": 0.010734299
+      "weight": 0.0112224
     },
     {
-      "symbol": "FCNCA",
-      "weight": 0.0105908
+      "symbol": "RKT",
+      "weight": 0.0107674
     },
     {
-      "symbol": "CUBI",
-      "weight": 0.010312901
+      "symbol": "BANF",
+      "weight": 0.010757901
     },
     {
-      "symbol": "GBCI",
-      "weight": 0.0101641
-    },
-    {
-      "symbol": "CATY",
-      "weight": 0.0100559
-    },
-    {
-      "symbol": "UCB",
-      "weight": 0.010039601
-    },
-    {
-      "symbol": "TXCP",
-      "weight": 0.0099911
-    },
-    {
-      "symbol": "OZK",
-      "weight": 0.0099633
+      "symbol": "CRBG",
+      "weight": 0.0104655
     },
     {
       "symbol": "EQH",
-      "weight": 0.009901499
+      "weight": 0.0104581
     },
     {
-      "symbol": "EBC",
-      "weight": 0.0098779
+      "symbol": "FCNCA",
+      "weight": 0.010406099
+    },
+    {
+      "symbol": "CUBI",
+      "weight": 0.0103093
+    },
+    {
+      "symbol": "WD",
+      "weight": 0.010278
+    },
+    {
+      "symbol": "VLY",
+      "weight": 0.0100991
+    },
+    {
+      "symbol": "CATY",
+      "weight": 0.010086699
     }
   ]
 }

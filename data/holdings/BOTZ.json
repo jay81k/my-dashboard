@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "ISRG",
-      "weight": 0.09941749
+      "weight": 0.1035575
     },
     {
       "symbol": "6861.T",
-      "weight": 0.0865078
+      "weight": 0.086783
     },
     {
       "symbol": "6954.T",
-      "weight": 0.085933305
-    },
-    {
-      "symbol": "NVDA",
-      "weight": 0.0780612
+      "weight": 0.085422
     },
     {
       "symbol": "ABBN.SW",
-      "weight": 0.0771416
+      "weight": 0.0756372
+    },
+    {
+      "symbol": "NVDA",
+      "weight": 0.061069198
     },
     {
       "symbol": "6273.T",
-      "weight": 0.046666197
-    },
-    {
-      "symbol": "6383.T",
-      "weight": 0.0343424
+      "weight": 0.045855597
     },
     {
       "symbol": "300124.SZ",
-      "weight": 0.029307598
+      "weight": 0.031363
     },
     {
-      "symbol": "CGNX",
-      "weight": 0.0260447
+      "symbol": "6383.T",
+      "weight": 0.0303251
     },
     {
       "symbol": "TSLA",
-      "weight": 0.023971401
+      "weight": 0.0260552
+    },
+    {
+      "symbol": "277810.KQ",
+      "weight": 0.0244056
     }
   ]
 }

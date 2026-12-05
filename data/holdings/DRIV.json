@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "MSFT",
-      "weight": 0.047441103
+      "weight": 0.0470292
     },
     {
       "symbol": "TSLA",
-      "weight": 0.036587
-    },
-    {
-      "symbol": "NVDA",
-      "weight": 0.0348116
+      "weight": 0.0400557
     },
     {
       "symbol": "7203.T",
-      "weight": 0.030179702
+      "weight": 0.0351908
     },
     {
       "symbol": "QCOM",
-      "weight": 0.028173398
+      "weight": 0.030950401
     },
     {
       "symbol": "GOOGL",
-      "weight": 0.0272117
+      "weight": 0.0303893
     },
     {
-      "symbol": "INTC",
-      "weight": 0.0230688
+      "symbol": "NVDA",
+      "weight": 0.0274159
     },
     {
       "symbol": "GM",
-      "weight": 0.0216387
+      "weight": 0.0222291
+    },
+    {
+      "symbol": "INTC",
+      "weight": 0.021952
     },
     {
       "symbol": "SWKS",
-      "weight": 0.020940298
+      "weight": 0.0215499
     },
     {
-      "symbol": "006400.KQ",
-      "weight": 0.0195057
+      "symbol": "WAB",
+      "weight": 0.020362
     }
   ]
 }

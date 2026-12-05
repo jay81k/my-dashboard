@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "NUE",
-      "weight": 0.0771369
+      "weight": 0.0775472
     },
     {
       "symbol": "BHP",
-      "weight": 0.0691444
+      "weight": 0.0689947
     },
     {
       "symbol": "RIO",
-      "weight": 0.063607
-    },
-    {
-      "symbol": "STLD",
-      "weight": 0.0582272
-    },
-    {
-      "symbol": "VALE",
-      "weight": 0.0577106
+      "weight": 0.063694
     },
     {
       "symbol": "RS",
-      "weight": 0.0556289
+      "weight": 0.0577879
+    },
+    {
+      "symbol": "VALE",
+      "weight": 0.0558
     },
     {
       "symbol": "MT",
-      "weight": 0.052051403
+      "weight": 0.055471502
+    },
+    {
+      "symbol": "STLD",
+      "weight": 0.055272296
     },
     {
       "symbol": "5401.T",
-      "weight": 0.047041796
+      "weight": 0.052709
     },
     {
       "symbol": "RIO.AX",
-      "weight": 0.0443107
+      "weight": 0.0433728
     },
     {
       "symbol": "TS",
-      "weight": 0.0429142
+      "weight": 0.043256503
     }
   ]
 }

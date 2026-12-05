@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "MRNA",
-      "weight": 0.0237372
+      "weight": 0.025358802
     },
     {
-      "symbol": "NTRA",
-      "weight": 0.0182078
+      "symbol": "INSM",
+      "weight": 0.0187057
     },
     {
-      "symbol": "HALO",
-      "weight": 0.0176962
+      "symbol": "TGTX",
+      "weight": 0.0178072
     },
     {
-      "symbol": "TWST",
-      "weight": 0.0176703
+      "symbol": "KYMR",
+      "weight": 0.0176976
     },
     {
       "symbol": "BIIB",
-      "weight": 0.017473001
+      "weight": 0.0174601
     },
     {
-      "symbol": "AMGN",
-      "weight": 0.0172932
-    },
-    {
-      "symbol": "EXEL",
-      "weight": 0.0172702
-    },
-    {
-      "symbol": "UTHR",
-      "weight": 0.0171533
-    },
-    {
-      "symbol": "ABBV",
-      "weight": 0.0170644
+      "symbol": "SYRE",
+      "weight": 0.0172571
     },
     {
       "symbol": "GILD",
-      "weight": 0.0170132
+      "weight": 0.0169794
+    },
+    {
+      "symbol": "REGN",
+      "weight": 0.016958
+    },
+    {
+      "symbol": "AMGN",
+      "weight": 0.0168155
+    },
+    {
+      "symbol": "BBIO",
+      "weight": 0.0165457
     }
   ]
 }

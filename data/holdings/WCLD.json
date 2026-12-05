@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "NTSK",
-      "weight": 0.02416
+      "weight": 0.0300052
     },
     {
       "symbol": "OKTA",
-      "weight": 0.022230899
-    },
-    {
-      "symbol": "TENB",
-      "weight": 0.021295
+      "weight": 0.024321401
     },
     {
       "symbol": "BRZE",
-      "weight": 0.021249799
-    },
-    {
-      "symbol": "PD",
-      "weight": 0.0198352
-    },
-    {
-      "symbol": "DOCU",
-      "weight": 0.0191195
+      "weight": 0.022783302
     },
     {
       "symbol": "ZS",
-      "weight": 0.0188789
+      "weight": 0.021786598
     },
     {
-      "symbol": "CRWD",
-      "weight": 0.0188189
-    },
-    {
-      "symbol": "GTLB",
-      "weight": 0.0187271
+      "symbol": "TENB",
+      "weight": 0.0216169
     },
     {
       "symbol": "AVPT",
-      "weight": 0.0184384
+      "weight": 0.020088699
+    },
+    {
+      "symbol": "KVYO",
+      "weight": 0.0199198
+    },
+    {
+      "symbol": "BILL",
+      "weight": 0.0197265
+    },
+    {
+      "symbol": "SAIL",
+      "weight": 0.0194993
+    },
+    {
+      "symbol": "FROG",
+      "weight": 0.0192858
     }
   ]
 }

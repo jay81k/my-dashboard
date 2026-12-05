@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "LLY",
-      "weight": 0.2326322
+      "weight": 0.2273881
     },
     {
       "symbol": "MRK",
-      "weight": 0.1257631
+      "weight": 0.118272
     },
     {
       "symbol": "NVO",
-      "weight": 0.0542212
-    },
-    {
-      "symbol": "PFE",
-      "weight": 0.050672002
-    },
-    {
-      "symbol": "TEVA.TA",
-      "weight": 0.0463547
+      "weight": 0.055394
     },
     {
       "symbol": "MCK",
-      "weight": 0.0463025
+      "weight": 0.0498325
     },
     {
-      "symbol": "BMY",
-      "weight": 0.044741
+      "symbol": "PFE",
+      "weight": 0.047115203
     },
     {
       "symbol": "COR",
-      "weight": 0.0424756
+      "weight": 0.045266498
+    },
+    {
+      "symbol": "TEVA.TA",
+      "weight": 0.0437669
+    },
+    {
+      "symbol": "BMY",
+      "weight": 0.043549098
     },
     {
       "symbol": "GSK",
-      "weight": 0.0422617
+      "weight": 0.0432729
     },
     {
-      "symbol": "AZN.L",
-      "weight": 0.0379597
+      "symbol": "SNY",
+      "weight": 0.039531
     }
   ]
 }

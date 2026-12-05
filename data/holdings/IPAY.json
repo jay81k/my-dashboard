@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "V",
-      "weight": 0.070898
+      "weight": 0.0740975
     },
     {
       "symbol": "MA",
-      "weight": 0.0699059
-    },
-    {
-      "symbol": "AXP",
-      "weight": 0.0604022
-    },
-    {
-      "symbol": "COF",
-      "weight": 0.0597809
+      "weight": 0.073327094
     },
     {
       "symbol": "PYPL",
-      "weight": 0.0588943
+      "weight": 0.06161
     },
     {
-      "symbol": "GPN",
-      "weight": 0.049401
+      "symbol": "AXP",
+      "weight": 0.060272697
     },
     {
-      "symbol": "CPAY",
-      "weight": 0.0458569
-    },
-    {
-      "symbol": "AFRM",
-      "weight": 0.045485903
+      "symbol": "COF",
+      "weight": 0.0540944
     },
     {
       "symbol": "FISV",
-      "weight": 0.045367498
+      "weight": 0.0535707
     },
     {
-      "symbol": "FIS",
-      "weight": 0.044471897
+      "symbol": "CPAY",
+      "weight": 0.0522477
+    },
+    {
+      "symbol": "GPN",
+      "weight": 0.048793897
+    },
+    {
+      "symbol": "XYZ",
+      "weight": 0.045081
+    },
+    {
+      "symbol": "TOST",
+      "weight": 0.044952404
     }
   ]
 }

@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "USFD",
-      "weight": 0.0131288
+      "weight": 0.0140626
     },
     {
       "symbol": "RS",
-      "weight": 0.0130657
-    },
-    {
-      "symbol": "PR",
-      "weight": 0.0127652
-    },
-    {
-      "symbol": "OVV",
-      "weight": 0.0117190005
-    },
-    {
-      "symbol": "SNX",
-      "weight": 0.0110821
-    },
-    {
-      "symbol": "DINO",
-      "weight": 0.0104188
+      "weight": 0.012485401
     },
     {
       "symbol": "SN",
-      "weight": 0.0101262
+      "weight": 0.0113691
+    },
+    {
+      "symbol": "SNX",
+      "weight": 0.0106461
+    },
+    {
+      "symbol": "PR",
+      "weight": 0.0106061995
     },
     {
       "symbol": "RGA",
-      "weight": 0.010125901
+      "weight": 0.0104519995
     },
     {
-      "symbol": "WCC",
-      "weight": 0.0097942
+      "symbol": "PFGC",
+      "weight": 0.0100595
+    },
+    {
+      "symbol": "OVV",
+      "weight": 0.009993101
     },
     {
       "symbol": "JLL",
-      "weight": 0.0096961
+      "weight": 0.0098315
+    },
+    {
+      "symbol": "JHX",
+      "weight": 0.0096591
     }
   ]
 }

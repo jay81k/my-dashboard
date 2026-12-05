@@ -2,44 +2,44 @@
   "symbol": "RSPD",
   "holdings": [
     {
-      "symbol": "HAS",
-      "weight": 0.027430799
+      "symbol": "MAR",
+      "weight": 0.025487699
     },
     {
       "symbol": "CCL",
-      "weight": 0.0260412
+      "weight": 0.0252723
     },
     {
-      "symbol": "MAR",
-      "weight": 0.024641199
-    },
-    {
-      "symbol": "NCLH",
-      "weight": 0.0242619
-    },
-    {
-      "symbol": "ULTA",
-      "weight": 0.0242206
+      "symbol": "HAS",
+      "weight": 0.025261
     },
     {
       "symbol": "RCL",
-      "weight": 0.024219502
-    },
-    {
-      "symbol": "EBAY",
-      "weight": 0.0240821
-    },
-    {
-      "symbol": "RL",
-      "weight": 0.0239982
+      "weight": 0.024747
     },
     {
       "symbol": "HLT",
-      "weight": 0.0238242
+      "weight": 0.0241197
     },
     {
-      "symbol": "TJX",
-      "weight": 0.0227827
+      "symbol": "ULTA",
+      "weight": 0.024058102
+    },
+    {
+      "symbol": "RL",
+      "weight": 0.0239904
+    },
+    {
+      "symbol": "LOW",
+      "weight": 0.02391
+    },
+    {
+      "symbol": "NCLH",
+      "weight": 0.023638899
+    },
+    {
+      "symbol": "DRI",
+      "weight": 0.0233989
     }
   ]
 }

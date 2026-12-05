@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "NVDA",
-      "weight": 0.2019254
+      "weight": 0.17672819
     },
     {
       "symbol": "TSM",
-      "weight": 0.0957566
-    },
-    {
-      "symbol": "TXN",
-      "weight": 0.056981303
+      "weight": 0.0991496
     },
     {
       "symbol": "AVGO",
-      "weight": 0.056143798
+      "weight": 0.0640895
+    },
+    {
+      "symbol": "TXN",
+      "weight": 0.0636204
     },
     {
       "symbol": "AMD",
-      "weight": 0.0534505
+      "weight": 0.053499397
+    },
+    {
+      "symbol": "QCOM",
+      "weight": 0.0502477
     },
     {
       "symbol": "ADI",
-      "weight": 0.049555603
-    },
-    {
-      "symbol": "MU",
-      "weight": 0.047497
-    },
-    {
-      "symbol": "ASML",
-      "weight": 0.044960096
+      "weight": 0.0489893
     },
     {
       "symbol": "KLAC",
-      "weight": 0.042775
+      "weight": 0.0454725
     },
     {
-      "symbol": "SKHY",
-      "weight": 0.041447703
+      "symbol": "ASML",
+      "weight": 0.0453045
+    },
+    {
+      "symbol": "MU",
+      "weight": 0.041335
     }
   ]
 }

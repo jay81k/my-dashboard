@@ -2,44 +2,44 @@
   "symbol": "XHB",
   "holdings": [
     {
-      "symbol": "ALLE",
-      "weight": 0.0391889
-    },
-    {
       "symbol": "SN",
-      "weight": 0.0391834
-    },
-    {
-      "symbol": "MAS",
-      "weight": 0.0370709
-    },
-    {
-      "symbol": "W",
-      "weight": 0.036924
+      "weight": 0.043277897
     },
     {
       "symbol": "CVCO",
-      "weight": 0.0366363
+      "weight": 0.040713802
+    },
+    {
+      "symbol": "ALLE",
+      "weight": 0.0391584
+    },
+    {
+      "symbol": "MAS",
+      "weight": 0.0387031
     },
     {
       "symbol": "CSL",
-      "weight": 0.0355573
+      "weight": 0.037882198
     },
     {
-      "symbol": "WSM",
-      "weight": 0.0354269
+      "symbol": "LOW",
+      "weight": 0.0370459
+    },
+    {
+      "symbol": "SKY",
+      "weight": 0.0366544
+    },
+    {
+      "symbol": "HD",
+      "weight": 0.0355759
+    },
+    {
+      "symbol": "IBP",
+      "weight": 0.0347703
     },
     {
       "symbol": "SSD",
-      "weight": 0.034912802
-    },
-    {
-      "symbol": "TOL",
-      "weight": 0.0344674
-    },
-    {
-      "symbol": "LEN",
-      "weight": 0.034333702
+      "weight": 0.0347137
     }
   ]
 }

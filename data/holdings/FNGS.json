@@ -2,44 +2,44 @@
   "symbol": "FNGS",
   "holdings": [
     {
-      "symbol": "PLTR",
-      "weight": 0.1145029
-    },
-    {
-      "symbol": "MSFT",
-      "weight": 0.109889604
-    },
-    {
       "symbol": "AAPL",
-      "weight": 0.1066761
-    },
-    {
-      "symbol": "AVGO",
-      "weight": 0.1032748
-    },
-    {
-      "symbol": "MU",
-      "weight": 0.1024782
-    },
-    {
-      "symbol": "NVDA",
-      "weight": 0.1015173
+      "weight": 0.1203833
     },
     {
       "symbol": "AMZN",
-      "weight": 0.1007347
+      "weight": 0.1153127
+    },
+    {
+      "symbol": "MSFT",
+      "weight": 0.112190396
+    },
+    {
+      "symbol": "PLTR",
+      "weight": 0.1102207
     },
     {
       "symbol": "META",
-      "weight": 0.0942669
+      "weight": 0.1042583
+    },
+    {
+      "symbol": "AVGO",
+      "weight": 0.1026781
     },
     {
       "symbol": "GOOGL",
-      "weight": 0.084128104
+      "weight": 0.0895041
     },
     {
       "symbol": "NFLX",
-      "weight": 0.08253141
+      "weight": 0.0889987
+    },
+    {
+      "symbol": "NVDA",
+      "weight": 0.0785235
+    },
+    {
+      "symbol": "MU",
+      "weight": 0.07793
     }
   ]
 }

@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "DELTA-R",
-      "weight": 0.123359606
+      "weight": 0.114987805
     },
     {
       "symbol": "PTT-R",
-      "weight": 0.0818194
+      "weight": 0.081775196
     },
     {
       "symbol": "ADVANC-R",
-      "weight": 0.0636662
-    },
-    {
-      "symbol": "AOT-R",
-      "weight": 0.0457414
-    },
-    {
-      "symbol": "GULF-R",
-      "weight": 0.0443969
+      "weight": 0.0654112
     },
     {
       "symbol": "CPALL-R",
-      "weight": 0.044036
-    },
-    {
-      "symbol": "PTTEP-R",
-      "weight": 0.0414855
+      "weight": 0.0530404
     },
     {
       "symbol": "BDMS-R",
-      "weight": 0.040970802
+      "weight": 0.0449153
+    },
+    {
+      "symbol": "AOT-R",
+      "weight": 0.0448856
+    },
+    {
+      "symbol": "GULF-R",
+      "weight": 0.043624703
+    },
+    {
+      "symbol": "PTTEP-R",
+      "weight": 0.0380391
     },
     {
       "symbol": "SCC-R",
-      "weight": 0.0357771
+      "weight": 0.0349137
     },
     {
-      "symbol": "KTB-R",
-      "weight": 0.029787801
+      "symbol": "KBANK-R",
+      "weight": 0.030234002
     }
   ]
 }

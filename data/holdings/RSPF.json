@@ -2,44 +2,44 @@
   "symbol": "RSPF",
   "holdings": [
     {
-      "symbol": "FDS",
-      "weight": 0.0155651
-    },
-    {
       "symbol": "CBOE",
-      "weight": 0.015183801
+      "weight": 0.0160562
     },
     {
       "symbol": "MRSH",
-      "weight": 0.015001301
+      "weight": 0.0158848
+    },
+    {
+      "symbol": "FISV",
+      "weight": 0.0157207
     },
     {
       "symbol": "AJG",
-      "weight": 0.014936301
-    },
-    {
-      "symbol": "NDAQ",
-      "weight": 0.0148813
-    },
-    {
-      "symbol": "V",
-      "weight": 0.0148787
-    },
-    {
-      "symbol": "MSCI",
-      "weight": 0.014857
-    },
-    {
-      "symbol": "MA",
-      "weight": 0.014853801
+      "weight": 0.0155323995
     },
     {
       "symbol": "EG",
-      "weight": 0.0147629
+      "weight": 0.0153078
     },
     {
-      "symbol": "SPGI",
-      "weight": 0.014706399
+      "symbol": "MA",
+      "weight": 0.015288101
+    },
+    {
+      "symbol": "V",
+      "weight": 0.0152573
+    },
+    {
+      "symbol": "NDAQ",
+      "weight": 0.015158201
+    },
+    {
+      "symbol": "AIZ",
+      "weight": 0.015102
+    },
+    {
+      "symbol": "CME",
+      "weight": 0.015086499
     }
   ]
 }

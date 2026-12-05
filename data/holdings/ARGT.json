@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "MELI",
-      "weight": 0.222282
+      "weight": 0.2362459
     },
     {
       "symbol": "YPF",
-      "weight": 0.1057761
+      "weight": 0.0834406
     },
     {
       "symbol": "VIST",
-      "weight": 0.0817267
+      "weight": 0.067459404
     },
     {
       "symbol": "GGAL",
-      "weight": 0.053825103
+      "weight": 0.0544884
     },
     {
       "symbol": "PAM",
-      "weight": 0.0478857
+      "weight": 0.047937497
     },
     {
       "symbol": "BMA",
-      "weight": 0.041765098
-    },
-    {
-      "symbol": "TGS",
-      "weight": 0.0381065
+      "weight": 0.0428334
     },
     {
       "symbol": "ANDINA-B",
-      "weight": 0.0367084
+      "weight": 0.0404456
+    },
+    {
+      "symbol": "TGS",
+      "weight": 0.0377858
+    },
+    {
+      "symbol": "CEPU",
+      "weight": 0.037494
     },
     {
       "symbol": "FVI.TO",
-      "weight": 0.0353035
-    },
-    {
-      "symbol": "SSRM.TO",
-      "weight": 0.0331132
+      "weight": 0.037490398
     }
   ]
 }

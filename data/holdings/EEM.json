@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "2330.TW",
-      "weight": 0.1584281
+      "weight": 0.1551188
     },
     {
       "symbol": "005930.KQ",
-      "weight": 0.0697628
+      "weight": 0.0615914
     },
     {
       "symbol": "000660.KQ",
-      "weight": 0.0519232
+      "weight": 0.047821596
     },
     {
       "symbol": "0700.HK",
-      "weight": 0.0265324
+      "weight": 0.0256138
     },
     {
       "symbol": "9988.HK",
-      "weight": 0.0183569
+      "weight": 0.0179998
     },
     {
       "symbol": "2454.TW",
-      "weight": 0.015335601
+      "weight": 0.015931701
     },
     {
       "symbol": "00939",
-      "weight": 0.0097377
-    },
-    {
-      "symbol": "005935",
-      "weight": 0.0092628
-    },
-    {
-      "symbol": "2317.TW",
-      "weight": 0.0081695
+      "weight": 0.0099511
     },
     {
       "symbol": "HDFCBANK.NS",
-      "weight": 0.0073559
+      "weight": 0.0098234
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "weight": 0.0087837
+    },
+    {
+      "symbol": "005935",
+      "weight": 0.0085889
     }
   ]
 }

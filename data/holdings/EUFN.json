@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "HSBA.L",
-      "weight": 0.0891148
+      "weight": 0.08619139
     },
     {
       "symbol": "ALV.DE",
-      "weight": 0.056461
+      "weight": 0.0592101
     },
     {
       "symbol": "SAN.MC",
-      "weight": 0.0488479
+      "weight": 0.050018802
     },
     {
       "symbol": "UBSG.SW",
-      "weight": 0.044991203
+      "weight": 0.0422788
     },
     {
       "symbol": "BBVA.MC",
-      "weight": 0.039763402
-    },
-    {
-      "symbol": "ZURN.SW",
-      "weight": 0.0339683
+      "weight": 0.0407002
     },
     {
       "symbol": "UCG.MI",
-      "weight": 0.0335409
+      "weight": 0.038740203
+    },
+    {
+      "symbol": "ZURN.SW",
+      "weight": 0.0349839
     },
     {
       "symbol": "BNP.PA",
-      "weight": 0.0287269
+      "weight": 0.0301947
     },
     {
       "symbol": "ISP.MI",
-      "weight": 0.028181601
+      "weight": 0.0263338
     },
     {
       "symbol": "INGA.AS",
-      "weight": 0.0274649
+      "weight": 0.0263127
     }
   ]
 }

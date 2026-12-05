@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "AAPL",
-      "weight": 0.15312271
+      "weight": 0.1738327
     },
     {
       "symbol": "NVDA",
-      "weight": 0.15076919
+      "weight": 0.1242157
     },
     {
       "symbol": "MSFT",
-      "weight": 0.117986
+      "weight": 0.121726304
     },
     {
       "symbol": "AVGO",
-      "weight": 0.0472298
+      "weight": 0.0519135
     },
     {
       "symbol": "AMD",
-      "weight": 0.045416098
+      "weight": 0.042535402
     },
     {
       "symbol": "MU",
-      "weight": 0.0403578
+      "weight": 0.0348091
     },
     {
       "symbol": "PLTR",
-      "weight": 0.0261107
+      "weight": 0.0263936
     },
     {
       "symbol": "CSCO",
-      "weight": 0.0253917
+      "weight": 0.0263498
+    },
+    {
+      "symbol": "PANW",
+      "weight": 0.022429299
     },
     {
       "symbol": "INTC",
-      "weight": 0.0201421
-    },
-    {
-      "symbol": "AMAT",
-      "weight": 0.019091701
+      "weight": 0.0200405
     }
   ]
 }

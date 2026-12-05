@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "DFIN",
-      "weight": 0.0227143
+      "weight": 0.0223366
     },
     {
       "symbol": "TW",
-      "weight": 0.0197593
-    },
-    {
-      "symbol": "FDS",
-      "weight": 0.0196096
+      "weight": 0.0209163
     },
     {
       "symbol": "CBOE",
-      "weight": 0.019066101
+      "weight": 0.0206287
     },
     {
       "symbol": "MORN",
-      "weight": 0.018962199
+      "weight": 0.0196984
     },
     {
       "symbol": "NDAQ",
-      "weight": 0.0187029
-    },
-    {
-      "symbol": "MSCI",
-      "weight": 0.0186671
-    },
-    {
-      "symbol": "SPGI",
-      "weight": 0.0185341
+      "weight": 0.0194903
     },
     {
       "symbol": "CME",
-      "weight": 0.0183058
+      "weight": 0.0193847
     },
     {
-      "symbol": "WLTH",
-      "weight": 0.0180344
+      "symbol": "FDS",
+      "weight": 0.0193476
+    },
+    {
+      "symbol": "MSCI",
+      "weight": 0.0193431
+    },
+    {
+      "symbol": "ICE",
+      "weight": 0.019112801
+    },
+    {
+      "symbol": "SPGI",
+      "weight": 0.0185364
     }
   ]
 }

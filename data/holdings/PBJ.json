@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "KR",
-      "weight": 0.057715997
+      "weight": 0.0600416
     },
     {
       "symbol": "KDP",
-      "weight": 0.0568785
+      "weight": 0.0560479
     },
     {
       "symbol": "KO",
-      "weight": 0.0518578
-    },
-    {
-      "symbol": "SYY",
-      "weight": 0.0501891
+      "weight": 0.054758
     },
     {
       "symbol": "SBUX",
-      "weight": 0.049525097
+      "weight": 0.0540633
     },
     {
-      "symbol": "ADM",
-      "weight": 0.0490988
+      "symbol": "SYY",
+      "weight": 0.0510313
     },
     {
       "symbol": "MNST",
-      "weight": 0.0490842
+      "weight": 0.0454828
+    },
+    {
+      "symbol": "ADM",
+      "weight": 0.044296097
     },
     {
       "symbol": "CTVA",
-      "weight": 0.0455373
+      "weight": 0.032890603
     },
     {
-      "symbol": "CART",
-      "weight": 0.030194
+      "symbol": "SAM",
+      "weight": 0.0319172
     },
     {
       "symbol": "COKE",
-      "weight": 0.0294941
+      "weight": 0.031614
     }
   ]
 }

@@ -2,44 +2,44 @@
   "symbol": "KRE",
   "holdings": [
     {
-      "symbol": "GBCI",
-      "weight": 0.011976301
+      "symbol": "VLY",
+      "weight": 0.0119739
     },
     {
       "symbol": "UCB",
-      "weight": 0.0118186
-    },
-    {
-      "symbol": "TXCP",
-      "weight": 0.0117615
-    },
-    {
-      "symbol": "OZK",
-      "weight": 0.0117397
+      "weight": 0.011908799
     },
     {
       "symbol": "EBC",
-      "weight": 0.0116396
+      "weight": 0.0117619
     },
     {
-      "symbol": "COLB",
-      "weight": 0.011611201
+      "symbol": "GBCI",
+      "weight": 0.0116563
+    },
+    {
+      "symbol": "OZK",
+      "weight": 0.011655101
     },
     {
       "symbol": "UBSI",
-      "weight": 0.0116033
+      "weight": 0.011575201
     },
     {
-      "symbol": "VLY",
-      "weight": 0.0115976
+      "symbol": "PB",
+      "weight": 0.0115711
     },
     {
-      "symbol": "PNFP",
-      "weight": 0.0115736
+      "symbol": "WTFC",
+      "weight": 0.0115275
+    },
+    {
+      "symbol": "NIC",
+      "weight": 0.011525299
     },
     {
       "symbol": "FIBK",
-      "weight": 0.011539901
+      "weight": 0.0114965
     }
   ]
 }

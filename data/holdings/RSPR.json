@@ -2,44 +2,44 @@
   "symbol": "RSPR",
   "holdings": [
     {
-      "symbol": "CCI",
-      "weight": 0.039664198
-    },
-    {
-      "symbol": "HST",
-      "weight": 0.0385975
-    },
-    {
       "symbol": "EXR",
-      "weight": 0.037518498
-    },
-    {
-      "symbol": "PSA",
-      "weight": 0.0370739
-    },
-    {
-      "symbol": "AMT",
-      "weight": 0.0359903
+      "weight": 0.0390468
     },
     {
       "symbol": "SPG",
-      "weight": 0.0358027
+      "weight": 0.0378182
     },
     {
-      "symbol": "KIM",
-      "weight": 0.0349798
+      "symbol": "CCI",
+      "weight": 0.0375075
+    },
+    {
+      "symbol": "HST",
+      "weight": 0.0374871
+    },
+    {
+      "symbol": "PSA",
+      "weight": 0.037486
     },
     {
       "symbol": "CSGP",
-      "weight": 0.0342956
+      "weight": 0.037356
     },
     {
-      "symbol": "IRM",
-      "weight": 0.034011
+      "symbol": "KIM",
+      "weight": 0.0359419
+    },
+    {
+      "symbol": "AMT",
+      "weight": 0.034867
+    },
+    {
+      "symbol": "WELL",
+      "weight": 0.0344748
     },
     {
       "symbol": "UDR",
-      "weight": 0.0337398
+      "weight": 0.0339209
     }
   ]
 }

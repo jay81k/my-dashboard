@@ -2,44 +2,44 @@
   "symbol": "XHE",
   "holdings": [
     {
+      "symbol": "ENOV",
+      "weight": 0.0228573
+    },
+    {
       "symbol": "GKOS",
-      "weight": 0.0208655
-    },
-    {
-      "symbol": "ISRG",
-      "weight": 0.0192992
-    },
-    {
-      "symbol": "GEHC",
-      "weight": 0.0185389
-    },
-    {
-      "symbol": "HAE",
-      "weight": 0.0183061
-    },
-    {
-      "symbol": "ATRC",
-      "weight": 0.0182289
-    },
-    {
-      "symbol": "BDX",
-      "weight": 0.0173761
-    },
-    {
-      "symbol": "OMCL",
-      "weight": 0.0171919
-    },
-    {
-      "symbol": "PODD",
-      "weight": 0.0171299
+      "weight": 0.0226759
     },
     {
       "symbol": "IDXX",
-      "weight": 0.0168813
+      "weight": 0.0214031
+    },
+    {
+      "symbol": "AXGN",
+      "weight": 0.020097101
+    },
+    {
+      "symbol": "GEHC",
+      "weight": 0.0198479
+    },
+    {
+      "symbol": "TFX",
+      "weight": 0.0190746
+    },
+    {
+      "symbol": "PRCT",
+      "weight": 0.0190168
     },
     {
       "symbol": "EW",
-      "weight": 0.016848
+      "weight": 0.0189314
+    },
+    {
+      "symbol": "ISRG",
+      "weight": 0.0188772
+    },
+    {
+      "symbol": "BDX",
+      "weight": 0.0187467
     }
   ]
 }

@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "XOM",
-      "weight": 0.2429253
+      "weight": 0.235992
     },
     {
       "symbol": "CVX",
-      "weight": 0.18293011
+      "weight": 0.1854586
     },
     {
       "symbol": "COP",
-      "weight": 0.072743
-    },
-    {
-      "symbol": "MPC",
-      "weight": 0.0464119
+      "weight": 0.0736627
     },
     {
       "symbol": "PSX",
-      "weight": 0.0452105
+      "weight": 0.0442773
     },
     {
-      "symbol": "VLO",
-      "weight": 0.0428338
+      "symbol": "MPC",
+      "weight": 0.043685097
     },
     {
       "symbol": "WMB",
-      "weight": 0.041242
+      "weight": 0.0422733
     },
     {
       "symbol": "EOG",
-      "weight": 0.0406777
+      "weight": 0.041936997
+    },
+    {
+      "symbol": "VLO",
+      "weight": 0.041001603
     },
     {
       "symbol": "SLB",
-      "weight": 0.0373643
+      "weight": 0.0387022
     },
     {
-      "symbol": "TRGP",
-      "weight": 0.0316421
+      "symbol": "KMI",
+      "weight": 0.033067502
     }
   ]
 }

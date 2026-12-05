@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "FIGR",
-      "weight": 0.035921
+      "weight": 0.0505831
     },
     {
       "symbol": "HOOD",
-      "weight": 0.0358203
-    },
-    {
-      "symbol": "GLXY",
-      "weight": 0.032444302
-    },
-    {
-      "symbol": "AMD",
-      "weight": 0.0284204
+      "weight": 0.0330252
     },
     {
       "symbol": "WULF",
-      "weight": 0.0283378
-    },
-    {
-      "symbol": "BLK",
-      "weight": 0.027727999
-    },
-    {
-      "symbol": "DELL",
-      "weight": 0.0264614
+      "weight": 0.0325278
     },
     {
       "symbol": "XYZ",
-      "weight": 0.0263724
+      "weight": 0.030136699
+    },
+    {
+      "symbol": "COIN",
+      "weight": 0.0284128
     },
     {
       "symbol": "HUT",
-      "weight": 0.026312001
+      "weight": 0.028219199
     },
     {
-      "symbol": "OPRA",
-      "weight": 0.025975201
+      "symbol": "RIOT",
+      "weight": 0.027915299
+    },
+    {
+      "symbol": "GLXY",
+      "weight": 0.027256802
+    },
+    {
+      "symbol": "AMD",
+      "weight": 0.0272315
+    },
+    {
+      "symbol": "IBM",
+      "weight": 0.0269535
     }
   ]
 }

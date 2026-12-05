@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "TTE.PA",
-      "weight": 0.092549294
+      "weight": 0.0843392
     },
     {
       "symbol": "SU.PA",
-      "weight": 0.072922304
-    },
-    {
-      "symbol": "AIR.PA",
-      "weight": 0.0638611
+      "weight": 0.068066
     },
     {
       "symbol": "AI.PA",
-      "weight": 0.062873
+      "weight": 0.0657408
+    },
+    {
+      "symbol": "AIR.PA",
+      "weight": 0.0631943
     },
     {
       "symbol": "OR.PA",
-      "weight": 0.058473803
-    },
-    {
-      "symbol": "MC.PA",
-      "weight": 0.0535902
-    },
-    {
-      "symbol": "SAF.PA",
-      "weight": 0.0531515
+      "weight": 0.058829498
     },
     {
       "symbol": "SAN.PA",
-      "weight": 0.0486746
+      "weight": 0.0585291
+    },
+    {
+      "symbol": "SAF.PA",
+      "weight": 0.0576915
     },
     {
       "symbol": "BNP.PA",
-      "weight": 0.0474336
+      "weight": 0.0485611
+    },
+    {
+      "symbol": "MC.PA",
+      "weight": 0.0475648
     },
     {
       "symbol": "CS.PA",
-      "weight": 0.0373246
+      "weight": 0.0394175
     }
   ]
 }

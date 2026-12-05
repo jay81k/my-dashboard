@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "GILD",
-      "weight": 0.0893832
+      "weight": 0.090376705
     },
     {
       "symbol": "AMGN",
-      "weight": 0.0830777
+      "weight": 0.0819894
     },
     {
       "symbol": "VRTX",
-      "weight": 0.0786577
+      "weight": 0.0718323
     },
     {
       "symbol": "REGN",
-      "weight": 0.062365
+      "weight": 0.0642433
     },
     {
       "symbol": "MRNA",
-      "weight": 0.0549268
-    },
-    {
-      "symbol": "NTRA",
-      "weight": 0.0378271
+      "weight": 0.0595398
     },
     {
       "symbol": "ARGX",
-      "weight": 0.033643
+      "weight": 0.0370654
+    },
+    {
+      "symbol": "NTRA",
+      "weight": 0.0288015
     },
     {
       "symbol": "BIIB",
-      "weight": 0.0252227
+      "weight": 0.0255777
     },
     {
-      "symbol": "RVMD",
-      "weight": 0.0250101
+      "symbol": "INSM",
+      "weight": 0.0245272
     },
     {
-      "symbol": "ILMN",
-      "weight": 0.024101501
+      "symbol": "ONC",
+      "weight": 0.024194902
     }
   ]
 }

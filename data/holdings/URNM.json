@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "CCO.TO",
-      "weight": 0.20286101
+      "weight": 0.1969199
     },
     {
       "symbol": "U-U.TO",
-      "weight": 0.1730569
+      "weight": 0.18579741
     },
     {
       "symbol": "NXE.TO",
-      "weight": 0.1309933
+      "weight": 0.1349358
     },
     {
       "symbol": "1164.HK",
-      "weight": 0.052051
+      "weight": 0.0519884
     },
     {
       "symbol": "KAP",
-      "weight": 0.050279498
+      "weight": 0.051206004
     },
     {
       "symbol": "YCA.L",
-      "weight": 0.047158297
-    },
-    {
-      "symbol": "UEC",
-      "weight": 0.041718103
+      "weight": 0.0500499
     },
     {
       "symbol": "DML.TO",
-      "weight": 0.0403501
+      "weight": 0.0413244
     },
     {
       "symbol": "PDN.AX",
-      "weight": 0.0389288
+      "weight": 0.038382698
     },
     {
-      "symbol": "EFR.TO",
-      "weight": 0.0332708
+      "symbol": "UEC",
+      "weight": 0.0380329
+    },
+    {
+      "symbol": "BMN.AX",
+      "weight": 0.0327764
     }
   ]
 }

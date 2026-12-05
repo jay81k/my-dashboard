@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "AMZN",
-      "weight": 0.2128973
+      "weight": 0.2199239
     },
     {
       "symbol": "TSLA",
-      "weight": 0.1878458
+      "weight": 0.1865274
     },
     {
       "symbol": "HD",
-      "weight": 0.0547311
+      "weight": 0.0566733
     },
     {
       "symbol": "MCD",
-      "weight": 0.0445511
+      "weight": 0.046104398
     },
     {
       "symbol": "TJX",
-      "weight": 0.040739898
-    },
-    {
-      "symbol": "SBUX",
-      "weight": 0.0310659
+      "weight": 0.0386515
     },
     {
       "symbol": "LOW",
-      "weight": 0.030815
+      "weight": 0.0334633
+    },
+    {
+      "symbol": "SBUX",
+      "weight": 0.0314092
     },
     {
       "symbol": "BKNG",
-      "weight": 0.029256498
+      "weight": 0.0284021
     },
     {
       "symbol": "MAR",
-      "weight": 0.022430899
+      "weight": 0.0226979
     },
     {
       "symbol": "HLT",
-      "weight": 0.0211039
+      "weight": 0.0209339
     }
   ]
 }

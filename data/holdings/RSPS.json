@@ -2,44 +2,44 @@
   "symbol": "RSPS",
   "holdings": [
     {
-      "symbol": "KR",
-      "weight": 0.0330532
-    },
-    {
-      "symbol": "WMT",
-      "weight": 0.0326113
-    },
-    {
-      "symbol": "MO",
-      "weight": 0.0321161
-    },
-    {
-      "symbol": "PG",
-      "weight": 0.0316534
+      "symbol": "CLX",
+      "weight": 0.0351839
     },
     {
       "symbol": "DLTR",
-      "weight": 0.0315965
+      "weight": 0.0351407
     },
     {
-      "symbol": "CHD",
-      "weight": 0.031477
+      "symbol": "WMT",
+      "weight": 0.0346995
     },
     {
-      "symbol": "PM",
-      "weight": 0.031414498
+      "symbol": "TSN",
+      "weight": 0.0342788
+    },
+    {
+      "symbol": "PG",
+      "weight": 0.0342452
     },
     {
       "symbol": "COST",
-      "weight": 0.0313449
+      "weight": 0.033785
     },
     {
-      "symbol": "KDP",
-      "weight": 0.0312186
+      "symbol": "KR",
+      "weight": 0.033555903
+    },
+    {
+      "symbol": "CHD",
+      "weight": 0.0330571
+    },
+    {
+      "symbol": "EL",
+      "weight": 0.0328654
     },
     {
       "symbol": "STZ",
-      "weight": 0.031110499
+      "weight": 0.0323798
     }
   ]
 }

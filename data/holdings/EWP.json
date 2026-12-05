@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "SAN.MC",
-      "weight": 0.163706
+      "weight": 0.16899401
     },
     {
       "symbol": "IBE.MC",
-      "weight": 0.1426353
+      "weight": 0.1551268
     },
     {
       "symbol": "BBVA.MC",
-      "weight": 0.12557359
-    },
-    {
-      "symbol": "REP.MC",
-      "weight": 0.053200897
-    },
-    {
-      "symbol": "ITX.MC",
-      "weight": 0.0457105
+      "weight": 0.1277764
     },
     {
       "symbol": "AMS.MC",
-      "weight": 0.0432101
+      "weight": 0.0461921
     },
     {
       "symbol": "FER",
-      "weight": 0.0425989
+      "weight": 0.044534303
+    },
+    {
+      "symbol": "REP.MC",
+      "weight": 0.0444481
     },
     {
       "symbol": "CABK.MC",
-      "weight": 0.0418482
+      "weight": 0.0440034
+    },
+    {
+      "symbol": "ITX.MC",
+      "weight": 0.043583397
     },
     {
       "symbol": "AENA.MC",
-      "weight": 0.0385569
+      "weight": 0.0392451
     },
     {
       "symbol": "SAB.MC",
-      "weight": 0.0354616
+      "weight": 0.0346229
     }
   ]
 }

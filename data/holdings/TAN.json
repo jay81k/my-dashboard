@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "NXT",
-      "weight": 0.111707
-    },
-    {
-      "symbol": "FSLR",
-      "weight": 0.0973822
+      "weight": 0.11075111
     },
     {
       "symbol": "ENLT.TA",
-      "weight": 0.0838447
+      "weight": 0.0891257
     },
     {
-      "symbol": "ENPH",
-      "weight": 0.060637597
+      "symbol": "FSLR",
+      "weight": 0.0887288
     },
     {
       "symbol": "HASI",
-      "weight": 0.0541824
+      "weight": 0.058326703
+    },
+    {
+      "symbol": "ENPH",
+      "weight": 0.0555719
     },
     {
       "symbol": "DORL.TA",
-      "weight": 0.0515038
+      "weight": 0.055169802
     },
     {
       "symbol": "CWEN",
-      "weight": 0.0449398
-    },
-    {
-      "symbol": "3800.HK",
-      "weight": 0.0400972
+      "weight": 0.046994198
     },
     {
       "symbol": "RUN",
-      "weight": 0.0395492
+      "weight": 0.038638502
     },
     {
-      "symbol": "SEDG",
-      "weight": 0.038894802
+      "symbol": "3800.HK",
+      "weight": 0.0379675
+    },
+    {
+      "symbol": "SLR.MC",
+      "weight": 0.0334927
     }
   ]
 }

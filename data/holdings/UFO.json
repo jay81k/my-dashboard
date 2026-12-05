@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "SPCX",
-      "weight": 0.14404279
-    },
-    {
-      "symbol": "TRMB",
-      "weight": 0.057926103
-    },
-    {
-      "symbol": "ECHO",
-      "weight": 0.0535147
-    },
-    {
-      "symbol": "VSAT",
-      "weight": 0.052640602
+      "weight": 0.1504839
     },
     {
       "symbol": "SIRI",
-      "weight": 0.0509369
+      "weight": 0.058234
     },
     {
       "symbol": "GRMN",
-      "weight": 0.050813098
+      "weight": 0.0546016
+    },
+    {
+      "symbol": "ECHO",
+      "weight": 0.0517809
+    },
+    {
+      "symbol": "VSAT",
+      "weight": 0.051487196
+    },
+    {
+      "symbol": "TRMB",
+      "weight": 0.0499473
     },
     {
       "symbol": "RKLB",
-      "weight": 0.044782802
-    },
-    {
-      "symbol": "ASTS",
-      "weight": 0.034672
+      "weight": 0.045315698
     },
     {
       "symbol": "GSAT",
-      "weight": 0.0331845
+      "weight": 0.0356903
+    },
+    {
+      "symbol": "MDA.TO",
+      "weight": 0.0345688
     },
     {
       "symbol": "IRDM",
-      "weight": 0.0317294
+      "weight": 0.0324234
     }
   ]
 }

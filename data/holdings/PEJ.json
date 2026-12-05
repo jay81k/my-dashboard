@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "MAR",
-      "weight": 0.0573964
-    },
-    {
-      "symbol": "SYY",
-      "weight": 0.051075403
-    },
-    {
-      "symbol": "SBUX",
-      "weight": 0.0504065
-    },
-    {
-      "symbol": "DAL",
-      "weight": 0.049289
-    },
-    {
-      "symbol": "LYV",
-      "weight": 0.048971
+      "weight": 0.058919203
     },
     {
       "symbol": "VIK",
-      "weight": 0.0487652
+      "weight": 0.0540408
+    },
+    {
+      "symbol": "SBUX",
+      "weight": 0.0517119
+    },
+    {
+      "symbol": "DAL",
+      "weight": 0.050184898
+    },
+    {
+      "symbol": "LYV",
+      "weight": 0.0492519
+    },
+    {
+      "symbol": "SYY",
+      "weight": 0.0488111
     },
     {
       "symbol": "ABNB",
-      "weight": 0.0443748
+      "weight": 0.0467947
     },
     {
       "symbol": "EXPE",
-      "weight": 0.0435042
+      "weight": 0.0368318
     },
     {
       "symbol": "CBRL",
-      "weight": 0.0337582
+      "weight": 0.035524
     },
     {
-      "symbol": "AMC",
-      "weight": 0.0323807
+      "symbol": "LION",
+      "weight": 0.0333479
     }
   ]
 }

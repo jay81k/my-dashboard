@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "GMEXICOB.MX",
-      "weight": 0.148871
+      "weight": 0.1296147
     },
     {
       "symbol": "GFNORTEO.MX",
-      "weight": 0.112283096
+      "weight": 0.1123051
     },
     {
       "symbol": "FEMSAUBD.MX",
-      "weight": 0.0890281
+      "weight": 0.0930874
     },
     {
       "symbol": "AMXB.MX",
-      "weight": 0.0792458
+      "weight": 0.0812161
     },
     {
       "symbol": "CEMEXCPO.MX",
-      "weight": 0.0455649
+      "weight": 0.0466734
     },
     {
       "symbol": "WALMEX.MX",
-      "weight": 0.043722
+      "weight": 0.042364
     },
     {
       "symbol": "GAPB.MX",
-      "weight": 0.0384091
+      "weight": 0.0380914
     },
     {
       "symbol": "PE&OLES.MX",
-      "weight": 0.033956498
+      "weight": 0.0319978
     },
     {
       "symbol": "AC.MX",
-      "weight": 0.028319199
+      "weight": 0.030395
     },
     {
-      "symbol": "FUNO11.MX",
-      "weight": 0.0250334
+      "symbol": "GCARSOA1.MX",
+      "weight": 0.027797999
     }
   ]
 }

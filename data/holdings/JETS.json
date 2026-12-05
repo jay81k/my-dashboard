@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "LUV",
-      "weight": 0.1216122
+      "weight": 0.124855496
     },
     {
       "symbol": "DAL",
-      "weight": 0.11221
-    },
-    {
-      "symbol": "AAL",
-      "weight": 0.1080437
+      "weight": 0.1111274
     },
     {
       "symbol": "UAL",
-      "weight": 0.10680351
+      "weight": 0.104115106
+    },
+    {
+      "symbol": "AAL",
+      "weight": 0.1036166
     },
     {
       "symbol": "ULCC",
-      "weight": 0.042652797
+      "weight": 0.048559
     },
     {
       "symbol": "ALGT",
-      "weight": 0.0352972
+      "weight": 0.0436389
     },
     {
       "symbol": "ALK",
-      "weight": 0.032987498
-    },
-    {
-      "symbol": "SKYW",
-      "weight": 0.0318448
-    },
-    {
-      "symbol": "AC.TO",
-      "weight": 0.026038202
+      "weight": 0.032229
     },
     {
       "symbol": "JBLU",
-      "weight": 0.0234898
+      "weight": 0.029839499
+    },
+    {
+      "symbol": "SKYW",
+      "weight": 0.0297461
+    },
+    {
+      "symbol": "AC.TO",
+      "weight": 0.0259497
     }
   ]
 }

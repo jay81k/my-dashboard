@@ -2,40 +2,40 @@
   "symbol": "ARKF",
   "holdings": [
     {
-      "symbol": "SHOP",
-      "weight": 0.0905538
-    },
-    {
       "symbol": "XYZ",
-      "weight": 0.0815104
+      "weight": 0.0953092
     },
     {
-      "symbol": "CRCL",
-      "weight": 0.061848603
-    },
-    {
-      "symbol": "COIN",
-      "weight": 0.0530396
-    },
-    {
-      "symbol": "HOOD",
-      "weight": 0.047813803
-    },
-    {
-      "symbol": "PLTR",
-      "weight": 0.046248697
+      "symbol": "SHOP",
+      "weight": 0.086936995
     },
     {
       "symbol": "META",
-      "weight": 0.045471203
-    },
-    {
-      "symbol": "TOST",
-      "weight": 0.0420381
+      "weight": 0.054903496
     },
     {
       "symbol": "AMZN",
-      "weight": 0.0380405
+      "weight": 0.049513
+    },
+    {
+      "symbol": "TOST",
+      "weight": 0.0489958
+    },
+    {
+      "symbol": "PLTR",
+      "weight": 0.0435398
+    },
+    {
+      "symbol": "CRCL",
+      "weight": 0.042943403
+    },
+    {
+      "symbol": "COIN",
+      "weight": 0.0399136
+    },
+    {
+      "symbol": "HOOD",
+      "weight": 0.0391672
     }
   ]
 }

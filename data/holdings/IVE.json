@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "AAPL",
-      "weight": 0.082479894
+      "weight": 0.0853071
     },
     {
       "symbol": "AMZN",
-      "weight": 0.0363665
+      "weight": 0.0394192
     },
     {
       "symbol": "XOM",
-      "weight": 0.025252901
+      "weight": 0.021930499
     },
     {
       "symbol": "WMT",
-      "weight": 0.0180528
-    },
-    {
-      "symbol": "CVX",
-      "weight": 0.015262
+      "weight": 0.0191369
     },
     {
       "symbol": "COST",
-      "weight": 0.0147238
+      "weight": 0.0158132
     },
     {
       "symbol": "TSLA",
-      "weight": 0.0140431
+      "weight": 0.0146323005
+    },
+    {
+      "symbol": "CVX",
+      "weight": 0.013832
     },
     {
       "symbol": "PG",
-      "weight": 0.0123175
+      "weight": 0.0132769
+    },
+    {
+      "symbol": "HD",
+      "weight": 0.0116993
     },
     {
       "symbol": "MRK",
-      "weight": 0.0120989
-    },
-    {
-      "symbol": "UNH",
-      "weight": 0.011980799
+      "weight": 0.0115827
     }
   ]
 }

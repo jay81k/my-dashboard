@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "ETE.AT",
-      "weight": 0.1422692
+      "weight": 0.1512641
     },
     {
       "symbol": "EUROB.AT",
-      "weight": 0.1173512
+      "weight": 0.1246015
     },
     {
       "symbol": "TPEIR.AT",
-      "weight": 0.1114316
+      "weight": 0.110525
     },
     {
       "symbol": "ALPHA.AT",
-      "weight": 0.0707831
-    },
-    {
-      "symbol": "MOH.AT",
-      "weight": 0.051188402
+      "weight": 0.0681748
     },
     {
       "symbol": "PPC.AT",
-      "weight": 0.0471891
-    },
-    {
-      "symbol": "MTLN.L",
-      "weight": 0.044752102
+      "weight": 0.0453068
     },
     {
       "symbol": "GEKTERNA.AT",
-      "weight": 0.040474802
+      "weight": 0.0440012
+    },
+    {
+      "symbol": "MOH.AT",
+      "weight": 0.0432196
+    },
+    {
+      "symbol": "OPTIMA.AT",
+      "weight": 0.042213403
     },
     {
       "symbol": "BELA.AT",
-      "weight": 0.0392572
+      "weight": 0.0396926
     },
     {
-      "symbol": "HTO.AT",
-      "weight": 0.036117002
+      "symbol": "MTLN.L",
+      "weight": 0.0396068
     }
   ]
 }

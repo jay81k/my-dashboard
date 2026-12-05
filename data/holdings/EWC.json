@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "RY",
-      "weight": 0.0910853
+      "weight": 0.087898195
     },
     {
       "symbol": "TD",
-      "weight": 0.0665361
+      "weight": 0.064288996
     },
     {
       "symbol": "SHOP",
-      "weight": 0.0617597
+      "weight": 0.0559088
     },
     {
       "symbol": "BMO.TO",
-      "weight": 0.0377944
-    },
-    {
-      "symbol": "CNQ.TO",
-      "weight": 0.037658703
-    },
-    {
-      "symbol": "BNS.TO",
-      "weight": 0.0371396
+      "weight": 0.036303
     },
     {
       "symbol": "ENB.TO",
-      "weight": 0.0349155
+      "weight": 0.0357348
+    },
+    {
+      "symbol": "BNS.TO",
+      "weight": 0.0346983
+    },
+    {
+      "symbol": "CNQ.TO",
+      "weight": 0.0325546
     },
     {
       "symbol": "CM.TO",
-      "weight": 0.034414202
-    },
-    {
-      "symbol": "SU.TO",
-      "weight": 0.0303527
+      "weight": 0.0320619
     },
     {
       "symbol": "AEM.TO",
-      "weight": 0.0271012
+      "weight": 0.029075
+    },
+    {
+      "symbol": "BN.TO",
+      "weight": 0.027901001
     }
   ]
 }

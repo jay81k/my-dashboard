@@ -3,27 +3,23 @@
   "holdings": [
     {
       "symbol": "FGXXX",
-      "weight": 0.1475706
+      "weight": 0.1736368
     },
     {
       "symbol": "TSLA",
-      "weight": 0.063104704
+      "weight": 0.057714902
     },
     {
       "symbol": "XBOX",
-      "weight": 0.0590503
+      "weight": 0.053166
     },
     {
       "symbol": "AAPL",
-      "weight": 0.0571786
+      "weight": 0.051928803
     },
     {
       "symbol": "AMZN",
-      "weight": 0.0535242
-    },
-    {
-      "symbol": "NVDA",
-      "weight": 0.049528398
+      "weight": 0.0509182
     }
   ]
 }

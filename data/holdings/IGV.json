@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "PANW",
-      "weight": 0.09072039
+      "weight": 0.1047828
     },
     {
       "symbol": "PLTR",
-      "weight": 0.09023771
+      "weight": 0.086336605
     },
     {
       "symbol": "MSFT",
-      "weight": 0.0882047
+      "weight": 0.086132094
     },
     {
       "symbol": "CRWD",
-      "weight": 0.0855065
+      "weight": 0.084022395
     },
     {
       "symbol": "ORCL",
-      "weight": 0.0671755
+      "weight": 0.067497104
+    },
+    {
+      "symbol": "APP",
+      "weight": 0.040925004
     },
     {
       "symbol": "CRM",
-      "weight": 0.0412888
-    },
-    {
-      "symbol": "NOW",
-      "weight": 0.0352692
+      "weight": 0.0364809
     },
     {
       "symbol": "ADBE",
-      "weight": 0.0351225
+      "weight": 0.0332469
     },
     {
-      "symbol": "INTU",
-      "weight": 0.032944802
+      "symbol": "FTNT",
+      "weight": 0.0328782
     },
     {
-      "symbol": "CDNS",
-      "weight": 0.0318855
+      "symbol": "NOW",
+      "weight": 0.031827
     }
   ]
 }

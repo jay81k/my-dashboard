@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "WMT",
-      "weight": 0.1114249
+      "weight": 0.1154809
     },
     {
       "symbol": "COST",
-      "weight": 0.0908775
+      "weight": 0.0954232
     },
     {
       "symbol": "PG",
-      "weight": 0.0760259
+      "weight": 0.0801186
     },
     {
       "symbol": "KO",
-      "weight": 0.0737478
+      "weight": 0.0740358
     },
     {
       "symbol": "PM",
-      "weight": 0.065876596
+      "weight": 0.056828998
     },
     {
       "symbol": "MO",
-      "weight": 0.046964597
+      "weight": 0.045286197
     },
     {
       "symbol": "CL",
-      "weight": 0.0442283
-    },
-    {
-      "symbol": "MDLZ",
-      "weight": 0.042511202
-    },
-    {
-      "symbol": "PEP",
-      "weight": 0.0410559
+      "weight": 0.0450984
     },
     {
       "symbol": "TGT",
-      "weight": 0.040047
+      "weight": 0.0436643
+    },
+    {
+      "symbol": "MDLZ",
+      "weight": 0.0431516
+    },
+    {
+      "symbol": "PEP",
+      "weight": 0.0418437
     }
   ]
 }

@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "CHILE.SN",
-      "weight": 0.12396789
-    },
-    {
-      "symbol": "SQM-B.SN",
-      "weight": 0.1138999
+      "weight": 0.1288452
     },
     {
       "symbol": "LTM.SN",
-      "weight": 0.100551
+      "weight": 0.126843
+    },
+    {
+      "symbol": "SQM-B.SN",
+      "weight": 0.0995135
     },
     {
       "symbol": "FALABELLA.SN",
-      "weight": 0.0553416
-    },
-    {
-      "symbol": "BSANTANDER.SN",
-      "weight": 0.046687003
-    },
-    {
-      "symbol": "COPEC.SN",
-      "weight": 0.0463344
-    },
-    {
-      "symbol": "BCI.SN",
-      "weight": 0.0441348
-    },
-    {
-      "symbol": "ENELCHILE.SN",
-      "weight": 0.0438626
+      "weight": 0.0619939
     },
     {
       "symbol": "PARAUCO.SN",
-      "weight": 0.0423438
+      "weight": 0.0468429
+    },
+    {
+      "symbol": "BSANTANDER.SN",
+      "weight": 0.0462622
+    },
+    {
+      "symbol": "BCI.SN",
+      "weight": 0.0456744
+    },
+    {
+      "symbol": "COPEC.SN",
+      "weight": 0.044345498
+    },
+    {
+      "symbol": "ENELCHILE.SN",
+      "weight": 0.0409877
     },
     {
       "symbol": "ANDINA-B",
-      "weight": 0.0409472
+      "weight": 0.0374133
     }
   ]
 }

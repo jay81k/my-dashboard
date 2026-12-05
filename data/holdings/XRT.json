@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "KSS",
-      "weight": 0.018623
+      "weight": 0.0211637
     },
     {
-      "symbol": "BBWI",
-      "weight": 0.0172568
+      "symbol": "UPBD",
+      "weight": 0.0210722
+    },
+    {
+      "symbol": "ASO",
+      "weight": 0.0182573
     },
     {
       "symbol": "VSXY",
-      "weight": 0.0171258
-    },
-    {
-      "symbol": "REAL",
-      "weight": 0.0168
-    },
-    {
-      "symbol": "ETSY",
-      "weight": 0.016771
+      "weight": 0.018202899
     },
     {
       "symbol": "OLLI",
-      "weight": 0.0167353
+      "weight": 0.0175949
+    },
+    {
+      "symbol": "AEO",
+      "weight": 0.017377501
+    },
+    {
+      "symbol": "REAL",
+      "weight": 0.0172832
     },
     {
       "symbol": "GME",
-      "weight": 0.016350599
+      "weight": 0.0171911
     },
     {
-      "symbol": "BJ",
-      "weight": 0.0162721
+      "symbol": "VVV",
+      "weight": 0.0167487
     },
     {
-      "symbol": "CART",
-      "weight": 0.016245
-    },
-    {
-      "symbol": "KR",
-      "weight": 0.0158758
+      "symbol": "DLTR",
+      "weight": 0.0166363
     }
   ]
 }

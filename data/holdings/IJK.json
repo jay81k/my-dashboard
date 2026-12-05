@@ -2,44 +2,44 @@
   "symbol": "IJK",
   "holdings": [
     {
-      "symbol": "OKTA",
-      "weight": 0.0201275
+      "symbol": "ATI",
+      "weight": 0.0153363
     },
     {
       "symbol": "FTI",
-      "weight": 0.0156918
+      "weight": 0.014456101
     },
     {
       "symbol": "UTHR",
-      "weight": 0.0149415005
-    },
-    {
-      "symbol": "ATI",
-      "weight": 0.0131196
-    },
-    {
-      "symbol": "XPO",
-      "weight": 0.0129145
+      "weight": 0.0143847
     },
     {
       "symbol": "THC",
-      "weight": 0.0128016
+      "weight": 0.0137192
     },
     {
-      "symbol": "ROKU",
-      "weight": 0.0119182
-    },
-    {
-      "symbol": "NVT",
-      "weight": 0.0118643
+      "symbol": "XPO",
+      "weight": 0.0129609
     },
     {
       "symbol": "RGLD",
-      "weight": 0.0112859
+      "weight": 0.0129421
     },
     {
       "symbol": "WWD",
-      "weight": 0.0104664005
+      "weight": 0.012654001
+    },
+    {
+      "symbol": "ITT",
+      "weight": 0.012142399
+    },
+    {
+      "symbol": "NVT",
+      "weight": 0.011035901
+    },
+    {
+      "symbol": "RBA.TO",
+      "weight": 0.0107373
     }
   ]
 }
