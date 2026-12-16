@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "UI",
-      "weight": 0.0444728
+      "weight": 0.0444535
     },
     {
       "symbol": "EXTR",
-      "weight": 0.0423665
+      "weight": 0.042348098
     },
     {
       "symbol": "MSI",
-      "weight": 0.040915597
+      "weight": 0.040897798
     },
     {
       "symbol": "GSAT",
-      "weight": 0.03654
+      "weight": 0.0365242
     },
     {
       "symbol": "CMCSA",
-      "weight": 0.0358268
+      "weight": 0.0358112
     },
     {
       "symbol": "VSAT",
-      "weight": 0.0351067
+      "weight": 0.0350915
     },
     {
       "symbol": "LBTYA",
-      "weight": 0.0344458
+      "weight": 0.0344308
     },
     {
       "symbol": "CALX",
-      "weight": 0.0336738
+      "weight": 0.0336591
     },
     {
       "symbol": "IRDM",
-      "weight": 0.0328841
+      "weight": 0.0328698
     },
     {
       "symbol": "TMUS",
-      "weight": 0.0328126
+      "weight": 0.0327984
     }
   ]
 }

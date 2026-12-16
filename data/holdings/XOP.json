@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "RRC",
-      "weight": 0.036601402
+      "weight": 0.0366458
     },
     {
       "symbol": "APA",
-      "weight": 0.0312149
+      "weight": 0.031252798
     },
     {
       "symbol": "EOG",
-      "weight": 0.0308459
+      "weight": 0.030883301
     },
     {
       "symbol": "COP",
-      "weight": 0.030355
+      "weight": 0.030391801
     },
     {
       "symbol": "CVX",
-      "weight": 0.0296736
+      "weight": 0.0297096
     },
     {
       "symbol": "XOM",
-      "weight": 0.0294266
+      "weight": 0.0294623
     },
     {
       "symbol": "OVV",
-      "weight": 0.0290575
+      "weight": 0.0290928
     },
     {
       "symbol": "CNX",
-      "weight": 0.029052
+      "weight": 0.0290872
     },
     {
       "symbol": "AR",
-      "weight": 0.0286185
+      "weight": 0.028653199
     },
     {
       "symbol": "EQT",
-      "weight": 0.0284798
+      "weight": 0.0285143
     }
   ]
 }

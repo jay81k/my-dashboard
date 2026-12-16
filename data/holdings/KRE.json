@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "VLY",
-      "weight": 0.0119739
+      "weight": 0.0119614005
     },
     {
       "symbol": "UCB",
-      "weight": 0.011908799
+      "weight": 0.011896401
     },
     {
       "symbol": "EBC",
-      "weight": 0.0117619
+      "weight": 0.0117496
     },
     {
       "symbol": "GBCI",
-      "weight": 0.0116563
+      "weight": 0.0116441
     },
     {
       "symbol": "OZK",
-      "weight": 0.011655101
+      "weight": 0.011642899
     },
     {
       "symbol": "UBSI",
-      "weight": 0.011575201
+      "weight": 0.0115631
     },
     {
       "symbol": "PB",
-      "weight": 0.0115711
+      "weight": 0.011559
     },
     {
       "symbol": "WTFC",
-      "weight": 0.0115275
+      "weight": 0.011515501
     },
     {
       "symbol": "NIC",
-      "weight": 0.011525299
+      "weight": 0.0115132
     },
     {
       "symbol": "FIBK",
-      "weight": 0.0114965
+      "weight": 0.0114845
     }
   ]
 }
