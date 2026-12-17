@@ -2,44 +2,44 @@
   "symbol": "MDY",
   "holdings": [
     {
-      "symbol": "TWLO",
-      "weight": 0.0132556
+      "symbol": "ATI",
+      "weight": 0.0075273
     },
     {
-      "symbol": "OKTA",
-      "weight": 0.010252
+      "symbol": "USFD",
+      "weight": 0.0071952
+    },
+    {
+      "symbol": "ROIV",
+      "weight": 0.0071698
     },
     {
       "symbol": "FTI",
-      "weight": 0.007861
-    },
-    {
-      "symbol": "NVT",
-      "weight": 0.0076607
-    },
-    {
-      "symbol": "ATI",
-      "weight": 0.0076116
-    },
-    {
-      "symbol": "ENTG",
-      "weight": 0.0069475
+      "weight": 0.0070953
     },
     {
       "symbol": "UTHR",
-      "weight": 0.0068594003
-    },
-    {
-      "symbol": "XPO",
-      "weight": 0.0060811
+      "weight": 0.0070603
     },
     {
       "symbol": "THC",
-      "weight": 0.006073
+      "weight": 0.0067337
     },
     {
-      "symbol": "SNX",
-      "weight": 0.0060612
+      "symbol": "ENTG",
+      "weight": 0.0066395
+    },
+    {
+      "symbol": "RS",
+      "weight": 0.0063883
+    },
+    {
+      "symbol": "XPO",
+      "weight": 0.0063615
+    },
+    {
+      "symbol": "RGLD",
+      "weight": 0.0063521997
     }
   ]
 }
