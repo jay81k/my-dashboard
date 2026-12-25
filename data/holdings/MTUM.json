@@ -2,44 +2,44 @@
   "symbol": "MTUM",
   "holdings": [
     {
-      "symbol": "AMD",
-      "weight": 0.0543256
-    },
-    {
-      "symbol": "JNJ",
-      "weight": 0.0418257
-    },
-    {
-      "symbol": "MU",
-      "weight": 0.041203
-    },
-    {
-      "symbol": "CSCO",
-      "weight": 0.0375521
+      "symbol": "LLY",
+      "weight": 0.0458883
     },
     {
       "symbol": "XOM",
-      "weight": 0.031153701
+      "weight": 0.0457683
+    },
+    {
+      "symbol": "MU",
+      "weight": 0.044552103
+    },
+    {
+      "symbol": "JNJ",
+      "weight": 0.0440243
+    },
+    {
+      "symbol": "AMD",
+      "weight": 0.0397245
+    },
+    {
+      "symbol": "ABBV",
+      "weight": 0.0384677
     },
     {
       "symbol": "PANW",
-      "weight": 0.0311251
+      "weight": 0.032852698
     },
     {
-      "symbol": "INTC",
-      "weight": 0.028363299
-    },
-    {
-      "symbol": "GOOGL",
-      "weight": 0.0265917
+      "symbol": "MRK",
+      "weight": 0.031053
     },
     {
       "symbol": "KO",
-      "weight": 0.0250649
+      "weight": 0.029027099
     },
     {
-      "symbol": "AMAT",
-      "weight": 0.0243483
+      "symbol": "CVX",
+      "weight": 0.0275179
     }
   ]
 }
