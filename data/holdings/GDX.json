@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "AEM.TO",
-      "weight": 0.115859
+      "weight": 0.114776604
     },
     {
       "symbol": "NEM",
-      "weight": 0.11435799
+      "weight": 0.1141067
     },
     {
       "symbol": "ABX.TO",
-      "weight": 0.0793185
+      "weight": 0.078306295
     },
     {
       "symbol": "FNV.TO",
-      "weight": 0.061779
+      "weight": 0.0622015
     },
     {
       "symbol": "WPM.TO",
-      "weight": 0.0604286
+      "weight": 0.060196098
     },
     {
       "symbol": "AU",
-      "weight": 0.0477461
+      "weight": 0.046680003
     },
     {
       "symbol": "GFI",
-      "weight": 0.042610403
+      "weight": 0.0420984
     },
     {
       "symbol": "K.TO",
-      "weight": 0.035039898
+      "weight": 0.0349653
     },
     {
       "symbol": "NST.AX",
-      "weight": 0.029807702
+      "weight": 0.0304587
     },
     {
       "symbol": "RGLD",
-      "weight": 0.0238896
+      "weight": 0.0240623
     }
   ]
 }

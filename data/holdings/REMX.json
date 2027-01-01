@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "ALB",
-      "weight": 0.0864639
+      "weight": 0.0855318
     },
     {
       "symbol": "SQM",
-      "weight": 0.084722206
+      "weight": 0.0828948
     },
     {
       "symbol": "LYC.AX",
-      "weight": 0.0808459
+      "weight": 0.0807103
     },
     {
       "symbol": "600111.SS",
-      "weight": 0.0757374
+      "weight": 0.0732555
     },
     {
       "symbol": "MP",
-      "weight": 0.0703416
+      "weight": 0.0725879
     },
     {
       "symbol": "PLS.AX",
-      "weight": 0.055858497
+      "weight": 0.0536078
     },
     {
       "symbol": "601958.SS",
-      "weight": 0.054274604
+      "weight": 0.0533028
     },
     {
       "symbol": "600549.SS",
-      "weight": 0.0487933
+      "weight": 0.0487772
     },
     {
       "symbol": "ILU.AX",
-      "weight": 0.046005502
+      "weight": 0.0457364
     },
     {
       "symbol": "600392.SS",
-      "weight": 0.0349131
+      "weight": 0.034762397
     }
   ]
 }

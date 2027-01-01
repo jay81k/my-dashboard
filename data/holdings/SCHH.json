@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "WELL",
-      "weight": 0.1041788
+      "weight": 0.1034295
     },
     {
       "symbol": "PLD",
-      "weight": 0.0806599
+      "weight": 0.081323005
     },
     {
       "symbol": "SPG",
-      "weight": 0.050137702
+      "weight": 0.0502205
     },
     {
       "symbol": "AMT",
-      "weight": 0.047905996
+      "weight": 0.048308503
     },
     {
       "symbol": "EQIX",
-      "weight": 0.0432701
+      "weight": 0.0436488
     },
     {
       "symbol": "DLR",
-      "weight": 0.0407482
+      "weight": 0.040412102
     },
     {
       "symbol": "O",
-      "weight": 0.0402331
+      "weight": 0.0400524
     },
     {
       "symbol": "PSA",
-      "weight": 0.0399563
+      "weight": 0.039767798
     },
     {
       "symbol": "VMRK",
-      "weight": 0.0331513
+      "weight": 0.0332753
     },
     {
       "symbol": "VTR",
-      "weight": 0.031931702
+      "weight": 0.0318877
     }
   ]
 }

@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "SLB",
-      "weight": 0.2094683
+      "weight": 0.207363
     },
     {
       "symbol": "BKR",
-      "weight": 0.1070162
+      "weight": 0.107310496
     },
     {
       "symbol": "HAL",
-      "weight": 0.0676238
+      "weight": 0.067318805
     },
     {
       "symbol": "FTI",
-      "weight": 0.0620995
+      "weight": 0.062307
     },
     {
       "symbol": "TS",
-      "weight": 0.059267502
-    },
-    {
-      "symbol": "RIG",
-      "weight": 0.049157903
+      "weight": 0.0593977
     },
     {
       "symbol": "SEI",
-      "weight": 0.048730403
+      "weight": 0.0508977
+    },
+    {
+      "symbol": "RIG",
+      "weight": 0.0479175
     },
     {
       "symbol": "WFRD",
-      "weight": 0.0469498
-    },
-    {
-      "symbol": "NOV",
-      "weight": 0.0404508
+      "weight": 0.0461625
     },
     {
       "symbol": "NE",
-      "weight": 0.0396976
+      "weight": 0.0403071
+    },
+    {
+      "symbol": "NOV",
+      "weight": 0.0399992
     }
   ]
 }
